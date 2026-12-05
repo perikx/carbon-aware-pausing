@@ -1,0 +1,7 @@
+L,H,energie,versatz_g_per_kwh,jobs,C_anderer_start,D_anderer_start,D_andere_pausen,C_ersparnis_pct_ohne,C_ersparnis_pct_mit,D_minus_C_pp_ohne,D_minus_C_pp_mit
+12,24,knoten-gpu,-50.0,814,23,7,19,4.9968,4.9617,1.114,1.1462
+12,24,knoten-gpu,50.0,814,23,12,10,4.9968,5.027,1.114,1.0769
+12,24,job-pc,-50.0,814,2,1,0,5.8724,5.8711,1.413,1.414
+12,24,job-pc,50.0,814,4,3,0,5.8724,5.8713,1.413,1.4144
+12,24,knoten-pc,-50.0,814,122,59,58,1.1688,1.0318,0.0489,0.0602
+12,24,knoten-pc,50.0,814,100,54,50,1.1688,1.1087,0.0489,0.0737
