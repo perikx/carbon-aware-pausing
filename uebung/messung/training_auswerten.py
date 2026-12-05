@@ -17,8 +17,10 @@ Je Pause k (Pod k endet nach dem Checkpoint, Pod k+1 setzt fort):
   restore      Daten geladen bis Checkpoint geladen
   anlauf       Checkpoint geladen bis erster Schritt fertig
 Übergang E_Ü = Energie über Leerlauf von checkpoint, kubernetes, laden, restore, anlauf
-plus die der ersten 30 s der Pause (Nachlauf). Zum Gegenprüfen: Energie aller
-Pods des pausierten Laufs minus Energie des Referenzlaufs, jeweils ab Pod angelegt.
+plus die der ersten 30 s der Pause (Nachlauf). Zusätzlich steht der Übergang mit der
+ganzen Pause als Nachlauf da (Tabellen 7.3 und A.1 der Arbeit, feste Pausen von 600 s).
+Zum Gegenprüfen: Energie aller Pods des pausierten Laufs minus Energie des Referenzlaufs,
+jeweils ab Pod angelegt.
 
     python training_auswerten.py <laufordner>
 """
@@ -71,7 +73,7 @@ def summe(windows: list[dict | None], key: str):
 
 def vergleichsarme(train: Path, samples: Samples, mark: dict, idle_w) -> dict:
     """Whole arm energy includes initial waiting, Pod startup, pauses and evaluation."""
-    plan = json.loads((train / "plan.json").read_text()) if (train / "plan.json").exists() else {}
+    plan = json.loads((train / "plan.json").read_text(encoding="utf-8")) if (train / "plan.json").exists() else {}
     arms = {}
     for name, folder, marker, comparison in (
             ("immediate", "referenz", "train_ref_create", None),
@@ -82,14 +84,14 @@ def vergleichsarme(train: Path, samples: Samples, mark: dict, idle_w) -> dict:
         state_path = train / folder / "carbon-state.json"
         if not rows and not contract:
             continue
-        state = json.loads(state_path.read_text()) if state_path.exists() else {}
+        state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
         released = contract.get("freigabe", mark.get(marker))
         finished = ev(rows, "finished")
         exits = [e["utc"] for e in rows if e["event"] == "exit"]
         end = max(exits) if exits else None
         deadline = contract.get("deadline")
         compare_path = train / comparison if comparison else None
-        comparison_result = json.loads(compare_path.read_text()) if compare_path and compare_path.exists() else None
+        comparison_result = json.loads(compare_path.read_text(encoding="utf-8")) if compare_path and compare_path.exists() else None
         pause = state.get("pause") or {}
         arms[name] = {
             "freigabe": released, "deadline": deadline, "fertig": finished is not None,
@@ -166,12 +168,15 @@ def analyse(run: Path) -> dict | None:
         aktiv = [phasen[name] for name, _ in PHASEN]
         e_aktiv = summe(aktiv, "gpu_energie_ueber_leerlauf_j")
         e_tail = phasen["nachlauf"]["gpu_energie_ueber_leerlauf_j"]
+        e_pause = phasen["pause"]["gpu_energie_ueber_leerlauf_j"]
         pausen.append({"pause": k + 1, "vollstaendig": True, "schritt": committed["step"],
                        "checkpoint_bytes": committed["bytes"], "phasen": phasen,
                        "uebergang_dauer_s": summe(aktiv, "dauer_s"),
                        "uebergang_ueber_leerlauf_j": e_aktiv,
                        "uebergang_mit_nachlauf_ueber_leerlauf_j":
-                           e_aktiv + e_tail if e_aktiv is not None and e_tail is not None else None})
+                           e_aktiv + e_tail if e_aktiv is not None and e_tail is not None else None,
+                       "uebergang_mit_ganzer_pause_ueber_leerlauf_j":
+                           e_aktiv + e_pause if e_aktiv is not None and e_pause is not None else None})
     out["pausen"] = pausen
     voll = [p for p in pausen if p["vollstaendig"]]
     agg = {f"{name}_dauer_s": stats([p["phasen"][name]["dauer_s"] for p in voll]) for name, _ in PHASEN + [("pause", ""), ("nachlauf", "")]}
@@ -179,6 +184,8 @@ def analyse(run: Path) -> dict | None:
                 for name, _ in PHASEN + [("pause", ""), ("nachlauf", "")]})
     agg["uebergang_dauer_s"] = stats([p["uebergang_dauer_s"] for p in voll])
     agg["uebergang_mit_nachlauf_ueber_leerlauf_j"] = stats([p["uebergang_mit_nachlauf_ueber_leerlauf_j"] for p in voll])
+    agg["uebergang_mit_ganzer_pause_ueber_leerlauf_j"] = stats(
+        [p["uebergang_mit_ganzer_pause_ueber_leerlauf_j"] for p in voll])
     out["aggregat"] = agg
 
     # Gegenprüfung: alle Pods des pausierten Laufs minus Referenz (jeweils ab Pod angelegt bis exit).
@@ -186,13 +193,17 @@ def analyse(run: Path) -> dict | None:
     ref_total = out["referenz"].get("gesamt")
     e_paused = summe(pod_windows, "gpu_energie_j")
     tails = summe([p["phasen"]["nachlauf"] for p in voll], "gpu_energie_ueber_leerlauf_j") if voll else None
+    pause_tails = summe([p["phasen"]["pause"] for p in voll], "gpu_energie_ueber_leerlauf_j") if voll else None
     if e_paused is not None and ref_total and ref_total["gpu_energie_j"] is not None and pods and voll \
             and len(voll) == len(pods) - 1 and tails is not None:
         out["gegenpruefung"] = {"pausiert_aktiv_j": e_paused, "referenz_j": ref_total["gpu_energie_j"],
-                                "mehr_je_pause_j": (e_paused - ref_total["gpu_energie_j"] + tails) / len(voll)}
-    out["vergleich"] = json.loads((train / "vergleich.json").read_text()) if (train / "vergleich.json").exists() else None
+                                "mehr_je_pause_j": (e_paused - ref_total["gpu_energie_j"] + tails) / len(voll),
+                                "mehr_je_pause_ganze_pause_j":
+                                    (e_paused - ref_total["gpu_energie_j"] + pause_tails) / len(voll)
+                                    if pause_tails is not None else None}
+    out["vergleich"] = json.loads((train / "vergleich.json").read_text(encoding="utf-8")) if (train / "vergleich.json").exists() else None
     if (train / "start-only").exists() or "start-only" in (
-            json.loads((train / "plan.json").read_text()).get("arme", {}) if (train / "plan.json").exists() else {}):
+            json.loads((train / "plan.json").read_text(encoding="utf-8")).get("arme", {}) if (train / "plan.json").exists() else {}):
         out["vergleichsarme"] = vergleichsarme(train, samples, mark, idle_w)
 
     e_trans = (agg["uebergang_mit_nachlauf_ueber_leerlauf_j"] or {}).get("p50")
@@ -240,11 +251,15 @@ def markdown(r: dict) -> list[str]:
     d, e = agg["uebergang_dauer_s"], agg["uebergang_mit_nachlauf_ueber_leerlauf_j"]
     md.append(f"| **Übergang mit Nachlauf** | **{fmt(d and d['p50'], 2, 's')}** | **{fmt(d and d['max'], 2, 's')}** "
               f"| **{fmt(e and e['p50'], 1, 'J')}** |")
+    d, e = agg["uebergang_dauer_s"], agg["uebergang_mit_ganzer_pause_ueber_leerlauf_j"]
+    md.append(f"| **Übergang mit ganzer Pause** | **{fmt(d and d['p50'], 2, 's')}** | **{fmt(d and d['max'], 2, 's')}** "
+              f"| **{fmt(e and e['p50'], 1, 'J')}** ({fmt(e and e['min'], 1, 'J')} bis {fmt(e and e['max'], 1, 'J')}) |")
     size = next((p["checkpoint_bytes"] for p in r["pausen"] if p.get("vollstaendig")), None)
     md += ["", f"Checkpoint: {fmt(size and size / 1e6, 0, 'MB')}."]
     if r.get("gegenpruefung"):
         md.append(f"Gegenprüfung (alle Pods des pausierten Laufs minus Referenzlauf, plus Nachlauf, je Pause): "
-                  f"{fmt(r['gegenpruefung']['mehr_je_pause_j'], 0, 'J')}. Das ist der Unterschied zweier Läufe von je "
+                  f"{fmt(r['gegenpruefung']['mehr_je_pause_j'], 0, 'J')} "
+                  f"(mit der ganzen Pause statt des Nachlaufs: {fmt(r['gegenpruefung'].get('mehr_je_pause_ganze_pause_j'), 0, 'J')}). Das ist der Unterschied zweier Läufe von je "
                   f"{fmt(r['gegenpruefung']['referenz_j'] / 1e6, 2, 'MJ')}: Schwankt die Trainingsleistung zwischen den "
                   "Läufen um 0,1 %, verschiebt das ihn schon um rund 1 kJ je Pause. Er zeigt nur die Größenordnung.")
     if r["breakeven"]:
@@ -278,13 +293,14 @@ def main() -> None:
     if result is None:
         print("Kein echtes Training in diesem Lauf.")
         return
-    (run / "training.json").write_text(json.dumps(result, indent=2, ensure_ascii=False))
+    (run / "training.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
     md = markdown(result)
     summary = run / "zusammenfassung.md"
-    with summary.open("a") as stream:
+    with summary.open("a", encoding="utf-8") as stream:
         stream.write("\n".join(md) + "\n")
     print("\n".join(md))
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     main()
