@@ -22,7 +22,7 @@ The two archive bundles contain raw Electricity Maps forecasts and are not publi
 | Dry run up to 5 December | `python -m prognose_archiv.nachspielen trockenlauf --ziel NEW_ARCHIVE --erzeugung NEW_GENERATION --aus OUT` | `trockenlauf.csv`, `trockenlauf-zusammenfassung.csv` |
 | Share of release positions in which none of the four comparison runs pauses | `python analysen/nullpause.py OUT/trockenlauf.csv` | printed: 265 of 632 (41.9 %) up to 27 November, 382 of 816 (46.8 %) up to 5 December |
 | Sensitivity to the transition parameter 2.52 kJ | `python analysen/sens_252.py . OLD_ARCHIVE OLD_GENERATION evidence/prognose-archiv-20261127/laeufe-nachgespielt.json OUT/sens-252.json` | `sens-252.json` |
-| Gain of D over C per week, release cohorts, size of losses per job, forecast offset of plus or minus 50 g/kWh (Figure 7.5, Table 7.9 caption, Section 7.4.2) | `python analysen/zeitverlauf.py . OLD_ARCHIVE NEW_ARCHIVE OLD_GENERATION NEW_GENERATION OUT` | `wochen.csv`, `kohorten.csv`, `verluste.csv`, `versatz.csv`, `zeitverlauf.meta.json` |
+| Gain of D over C per week, release cohorts, size of losses per job, forecast offset of plus or minus 50 g/kWh (Figure 7.5 and Section 7.4.2 of the thesis) | `python analysen/zeitverlauf.py . OLD_ARCHIVE NEW_ARCHIVE OLD_GENERATION NEW_GENERATION OUT` | `wochen.csv`, `kohorten.csv`, `verluste.csv`, `versatz.csv`, `zeitverlauf.meta.json` |
 | Historical replay without displays | `python analysen/headless.py . OUT/historisch-ohne-bildschirme.csv` | reads `research/data/ci_de_2018_2020_hourly.csv` |
 | Table A.5: N and AR(1) columns | `python analysen/rang.py . OLD_ARCHIVE OLD_GENERATION` and `python analysen/rang_ar1.py . OLD_ARCHIVE OLD_GENERATION` | printed. Needs SciPy |
 
