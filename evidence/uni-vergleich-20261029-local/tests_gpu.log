@@ -1,0 +1,115 @@
+/tmp/ba-professor-313/lib/python3.13/site-packages/torch/_subclasses/functional_tensor.py:283: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+test_api_evidence_projection_excludes_secrets (test_kube.KubeTests.test_api_evidence_projection_excludes_secrets) ... ok
+test_auth_denial_is_clear_boolean_not_transport_retry (test_kube.KubeTests.test_auth_denial_is_clear_boolean_not_transport_retry) ... ok
+test_backend_will_not_adopt_unjournalled_job_even_with_run_label (test_kube.KubeTests.test_backend_will_not_adopt_unjournalled_job_even_with_run_label) ... ok
+test_changed_global_default_cannot_change_request_context (test_kube.KubeTests.test_changed_global_default_cannot_change_request_context) ... ok
+test_cleanup_records_owned_orphan_uid_but_never_foreign_child (test_kube.KubeTests.test_cleanup_records_owned_orphan_uid_but_never_foreign_child) ... ok
+test_cleanup_without_confirmed_namespace_ownership_does_nothing (test_kube.KubeTests.test_cleanup_without_confirmed_namespace_ownership_does_nothing) ... ok
+test_conflict_is_distinct_but_still_permanent (test_kube.KubeTests.test_conflict_is_distinct_but_still_permanent) ... ok
+test_context_repointed_to_other_cluster_prevents_write (test_kube.KubeTests.test_context_repointed_to_other_cluster_prevents_write) ... ok
+test_create_foreign_label_is_rejected (test_kube.KubeTests.test_create_foreign_label_is_rejected) ... ok
+test_create_is_create_not_apply_and_records_uid (test_kube.KubeTests.test_create_is_create_not_apply_and_records_uid) ... ok
+test_create_lost_ack_is_not_adopted_or_retried (test_kube.KubeTests.test_create_lost_ack_is_not_adopted_or_retried) ... ok
+test_delete_conflict_never_retries_against_a_different_object (test_kube.KubeTests.test_delete_conflict_never_retries_against_a_different_object) ... ok
+test_delete_conflict_rereads_and_retries_with_uid_precondition (test_kube.KubeTests.test_delete_conflict_rereads_and_retries_with_uid_precondition) ... ok
+test_delete_does_not_delete_name_reused_by_foreign_uid (test_kube.KubeTests.test_delete_does_not_delete_name_reused_by_foreign_uid) ... ok
+test_delete_timeout_not_reported_as_success (test_kube.KubeTests.test_delete_timeout_not_reported_as_success) ... ok
+test_delete_uses_uid_and_resource_version_preconditions (test_kube.KubeTests.test_delete_uses_uid_and_resource_version_preconditions) ... ok
+test_every_request_has_explicit_context_and_finite_timeout (test_kube.KubeTests.test_every_request_has_explicit_context_and_finite_timeout) ... ok
+test_forbidden_error_does_not_archive_auth_stdout (test_kube.KubeTests.test_forbidden_error_does_not_archive_auth_stdout) ... ok
+test_foreign_namespace_resources_prevent_namespace_deletion (test_kube.KubeTests.test_foreign_namespace_resources_prevent_namespace_deletion) ... ok
+test_missing_kubectl_is_clear (test_kube.KubeTests.test_missing_kubectl_is_clear) ... ok
+test_namespace_replacement_prevents_write (test_kube.KubeTests.test_namespace_replacement_prevents_write) ... ok
+test_node_replacement_prevents_write (test_kube.KubeTests.test_node_replacement_prevents_write) ... ok
+test_preflight_checks_every_list_right_cleanup_needs (test_kube.KubeTests.test_preflight_checks_every_list_right_cleanup_needs) ... ok
+test_probe_and_training_manifests_bind_same_node_gpu_runtime_storage (test_kube.KubeTests.test_probe_and_training_manifests_bind_same_node_gpu_runtime_storage) ... ok
+test_registry_cannot_change_confirmed_uid (test_kube.KubeTests.test_registry_cannot_change_confirmed_uid) ... ok
+test_reject_config_case_seconds (test_kube.KubeTests.test_reject_config_case_seconds) ... ok
+test_reject_config_context (test_kube.KubeTests.test_reject_config_context) ... ok
+test_reject_config_controller_root (test_kube.KubeTests.test_reject_config_controller_root) ... ok
+test_reject_config_expected_gpu_uuid (test_kube.KubeTests.test_reject_config_expected_gpu_uuid) ... ok
+test_reject_config_host_root (test_kube.KubeTests.test_reject_config_host_root) ... ok
+test_reject_config_image (test_kube.KubeTests.test_reject_config_image) ... ok
+test_reject_config_namespace (test_kube.KubeTests.test_reject_config_namespace) ... ok
+test_reject_config_runtime_class (test_kube.KubeTests.test_reject_config_runtime_class) ... ok
+test_reject_config_uid (test_kube.KubeTests.test_reject_config_uid) ... ok
+test_storage_is_local_retain_and_explicitly_prebound (test_kube.KubeTests.test_storage_is_local_retain_and_explicitly_prebound) ... ok
+test_timeout_is_explicit_and_no_credential_output_archived (test_kube.KubeTests.test_timeout_is_explicit_and_no_credential_output_archived) ... ok
+test_unconfirmed_job_create_is_final_not_a_futile_retry (test_kube.KubeTests.test_unconfirmed_job_create_is_final_not_a_futile_retry) ... ok
+test_image_id_drift_is_rejected_before_grant (test_orchestration.BackendObservationTests.test_image_id_drift_is_rejected_before_grant) ... ok
+test_observation_log_preserves_old_pod_absence (test_orchestration.BackendObservationTests.test_observation_log_preserves_old_pod_absence) ... ok
+test_pending_pod_without_image_id_receives_no_grant (test_orchestration.BackendObservationTests.test_pending_pod_without_image_id_receives_no_grant) ... ok
+test_two_pending_pods_are_not_hidden_from_core_safety_check (test_orchestration.BackendObservationTests.test_two_pending_pods_are_not_hidden_from_core_safety_check) ... ok
+test_wrong_node_is_rejected (test_orchestration.BackendObservationTests.test_wrong_node_is_rejected) ... ok
+test_attestation_records_actual_granted_uid_and_epoch (test_orchestration.OrchestrationTests.test_attestation_records_actual_granted_uid_and_epoch) ... ok
+test_attestation_runs_under_grant_and_exclusive_trainer_lock (test_orchestration.OrchestrationTests.test_attestation_runs_under_grant_and_exclusive_trainer_lock) ... ok
+test_controller_timeout_preserves_uncertain_outcome (test_orchestration.OrchestrationTests.test_controller_timeout_preserves_uncertain_outcome) ... ok
+test_execute_requires_explicit_dedicated_slot_confirmation (test_orchestration.OrchestrationTests.test_execute_requires_explicit_dedicated_slot_confirmation) ... usage: gpu_smoke [-h] [--config CONFIG] [--series SERIES] [--execute]
+                 [--dedicated-gpu]
+                 {inspect,probe,run,cleanup}
+gpu_smoke: error: --execute also requires --dedicated-gpu and an agreed exclusive time slot
+ok
+test_expired_grant_does_not_call_hook (test_orchestration.OrchestrationTests.test_expired_grant_does_not_call_hook) ... ok
+test_failed_comparison_is_never_hidden_by_successful_controller (test_orchestration.OrchestrationTests.test_failed_comparison_is_never_hidden_by_successful_controller) ... ok
+test_full_mock_series_freezes_probe_contract_before_each_training (test_orchestration.OrchestrationTests.test_full_mock_series_freezes_probe_contract_before_each_training) ... ok
+test_gpu_controller_held_writer_lock_is_durable_failure_not_lock_contention (test_orchestration.OrchestrationTests.test_gpu_controller_held_writer_lock_is_durable_failure_not_lock_contention) ... ok
+test_gpu_worker_rejects_cpu_run_before_probe (test_orchestration.OrchestrationTests.test_gpu_worker_rejects_cpu_run_before_probe) ... ok
+test_gpu_worker_rejects_different_physical_gpu (test_orchestration.OrchestrationTests.test_gpu_worker_rejects_different_physical_gpu) ... ok
+test_gpu_worker_rejects_environment_changed_after_freeze (test_orchestration.OrchestrationTests.test_gpu_worker_rejects_environment_changed_after_freeze) ... ok
+test_missing_attempt_gpu_evidence_is_not_gpu_success (test_orchestration.OrchestrationTests.test_missing_attempt_gpu_evidence_is_not_gpu_success) ... ok
+test_plain_job_complete_is_not_gpu_success (test_orchestration.OrchestrationTests.test_plain_job_complete_is_not_gpu_success) ... ok
+test_probe_failure_archived_and_no_training_started (test_orchestration.OrchestrationTests.test_probe_failure_archived_and_no_training_started) ... ok
+test_probe_only_success_is_never_claimed_as_training_test (test_orchestration.OrchestrationTests.test_probe_only_success_is_never_claimed_as_training_test) ... ok
+test_read_only_cli_never_starts_series (test_orchestration.OrchestrationTests.test_read_only_cli_never_starts_series) ... ok
+test_real_controller_subprocess_launcher_archives_exit (test_orchestration.OrchestrationTests.test_real_controller_subprocess_launcher_archives_exit) ... ok
+test_real_gpu_controller_process_exits_75_after_mocked_accepted (test_orchestration.OrchestrationTests.test_real_gpu_controller_process_exits_75_after_mocked_accepted) ... ok
+test_revoked_grant_during_probe_prevents_trainer_initialization (test_orchestration.OrchestrationTests.test_revoked_grant_during_probe_prevents_trainer_initialization) ... ok
+test_unconfirmed_cleanup_cannot_be_passed (test_orchestration.OrchestrationTests.test_unconfirmed_cleanup_cannot_be_passed) ... ok
+test_unconfirmed_gpu_job_create_fails_at_once_instead_of_burning_retries (test_orchestration.OrchestrationTests.test_unconfirmed_gpu_job_create_fails_at_once_instead_of_burning_retries) ... ok
+test_user_abort_archived_and_cleanup_attempted (test_orchestration.OrchestrationTests.test_user_abort_archived_and_cleanup_attempted) ... ok
+test_contract_symlink_is_rejected (test_runtime.RuntimeTests.test_contract_symlink_is_rejected) ... ok
+test_frozen_contract_is_create_only_and_content_addressed (test_runtime.RuntimeTests.test_frozen_contract_is_create_only_and_content_addressed) ... ok
+test_local_filesystem_selects_longest_effective_mount (test_runtime.RuntimeTests.test_local_filesystem_selects_longest_effective_mount) ... ok
+test_missing_cublas_determinism_is_failure (test_runtime.RuntimeTests.test_missing_cublas_determinism_is_failure) ... ok
+test_mount_escape_decoding (test_runtime.RuntimeTests.test_mount_escape_decoding) ... ok
+test_multiple_visible_gpus_are_failure (test_runtime.RuntimeTests.test_multiple_visible_gpus_are_failure) ... ok
+test_no_cuda_is_failure_not_cpu_fallback (test_runtime.RuntimeTests.test_no_cuda_is_failure_not_cpu_fallback) ... ok
+test_reject_code_identity (test_runtime.RuntimeTests.test_reject_code_identity) ... ok
+test_reject_cpu_environment (test_runtime.RuntimeTests.test_reject_cpu_environment) ... ok
+test_reject_cpu_result (test_runtime.RuntimeTests.test_reject_cpu_result) ... ok
+test_reject_cpu_torch (test_runtime.RuntimeTests.test_reject_cpu_torch) ... ok
+test_reject_failed_operation (test_runtime.RuntimeTests.test_reject_failed_operation) ... ok
+test_reject_mig_uuid (test_runtime.RuntimeTests.test_reject_mig_uuid) ... ok
+test_reject_missing_gpu_uuid (test_runtime.RuntimeTests.test_reject_missing_gpu_uuid) ... ok
+test_reject_nondeterminism (test_runtime.RuntimeTests.test_reject_nondeterminism) ... ok
+test_reject_old_driver (test_runtime.RuntimeTests.test_reject_old_driver) ... ok
+test_reject_rng_bool (test_runtime.RuntimeTests.test_reject_rng_bool) ... ok
+test_reject_schema (test_runtime.RuntimeTests.test_reject_schema) ... ok
+test_reject_source_identity (test_runtime.RuntimeTests.test_reject_source_identity) ... ok
+test_reject_storage_cifs (test_runtime.RuntimeTests.test_reject_storage_cifs) ... ok
+test_reject_storage_fuse_sshfs (test_runtime.RuntimeTests.test_reject_storage_fuse_sshfs) ... ok
+test_reject_storage_nfs (test_runtime.RuntimeTests.test_reject_storage_nfs) ... ok
+test_reject_storage_nfs4 (test_runtime.RuntimeTests.test_reject_storage_nfs4) ... ok
+test_reject_storage_overlay (test_runtime.RuntimeTests.test_reject_storage_overlay) ... ok
+test_reject_storage_tmpfs (test_runtime.RuntimeTests.test_reject_storage_tmpfs) ... ok
+test_reject_tf32 (test_runtime.RuntimeTests.test_reject_tf32) ... ok
+test_reject_two_rng_devices (test_runtime.RuntimeTests.test_reject_two_rng_devices) ... ok
+test_reject_unknown_driver (test_runtime.RuntimeTests.test_reject_unknown_driver) ... ok
+test_reject_unknown_model (test_runtime.RuntimeTests.test_reject_unknown_model) ... ok
+test_reject_wrong_cuda (test_runtime.RuntimeTests.test_reject_wrong_cuda) ... ok
+test_reject_wrong_python_patch (test_runtime.RuntimeTests.test_reject_wrong_python_patch) ... ok
+test_reject_wrong_torch_release (test_runtime.RuntimeTests.test_reject_wrong_torch_release) ... ok
+test_runtime_source_commit_unknown_is_clear_failure (test_runtime.RuntimeTests.test_runtime_source_commit_unknown_is_clear_failure) ... ok
+test_stacked_mounts_use_the_last_listed_effective_mount (test_runtime.RuntimeTests.test_stacked_mounts_use_the_last_listed_effective_mount) ... ok
+test_valid_gpu_contract_never_touches_controller_cuda (test_runtime.RuntimeTests.test_valid_gpu_contract_never_touches_controller_cuda) ... ok
+test_write_once_never_exposes_an_empty_or_partial_file (test_runtime.RuntimeTests.test_write_once_never_exposes_an_empty_or_partial_file) ... ok
+test_file_visibility_without_lock_exclusion_is_rejected (test_storage.StorageTests.test_file_visibility_without_lock_exclusion_is_rejected) ... ok
+test_missing_peer_response_has_finite_timeout (test_storage.StorageTests.test_missing_peer_response_has_finite_timeout) ... ok
+test_real_process_lock_exclusion_in_both_directions (test_storage.StorageTests.test_real_process_lock_exclusion_in_both_directions) ... ok
+test_wrong_storage_challenge_is_rejected (test_storage.StorageTests.test_wrong_storage_challenge_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 104 tests in 18.162s
+
+OK

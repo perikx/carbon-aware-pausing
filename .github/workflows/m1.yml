@@ -1,0 +1,88 @@
+name: M1 checkpoint resume
+on:
+  pull_request:
+    paths: ['m1/**', 'prototype/**', 'tests/**', 'uebung/messung/**', 'tests_messung/**', 'tests_m1/**', 'tests_audit/**', 'tests_gpu/**', 'tests_prognose/**', 'prognose_archiv/**', 'tests_replay/**', 'replay/trace_replay.py', 'Dockerfile.m1', '.github/workflows/m1.yml', '.dockerignore']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: m1-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  cpu-and-kubernetes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Install pinned CPU runtime
+        run: python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Existing analytical regression tests
+        run: |
+          mkdir -p evidence/ci
+          set -o pipefail
+          python -m unittest discover -s tests -v 2>&1 | tee evidence/ci/analytical-tests.log
+      - name: New unit and protocol tests
+        run: |
+          set -o pipefail
+          python -m unittest discover -s tests_m1 -v 2>&1 | tee evidence/ci/m1-tests.log
+      - name: Forecast archive and live rule against replay
+        run: |
+          python -m pip install numpy
+          python -m unittest discover -s tests_prognose -v
+          python -m unittest discover -s tests_replay -p test_live_carbon.py -v
+      - name: Original independent audit regressions
+        run: |
+          set -o pipefail
+          python -m unittest discover -s tests_audit -v 2>&1 | tee evidence/ci/audit-regressions.log
+      - name: Measurement and evaluation scripts
+        run: |
+          set -o pipefail
+          python -m unittest discover -s tests_messung -v 2>&1 | tee evidence/ci/measurement-tests.log
+      - name: GPU-orchestration CPU tests (mocked API and CUDA, no GPU)
+        run: |
+          set -o pipefail
+          python -m unittest discover -s tests_gpu -v 2>&1 | tee evidence/ci/gpu-orchestration-tests.log
+      - name: Real process proof at four boundaries
+        run: python -m m1.proof --output evidence/ci/process-proof
+      - name: Build one image for all Kubernetes variants
+        run: docker build -f Dockerfile.m1 -t ba-m1:${{ github.sha }} .
+      - name: Install pinned kind
+        run: |
+          curl --fail --location --retry 3 -o kind-linux-amd64 https://github.com/kubernetes-sigs/kind/releases/download/v0.31.0/kind-linux-amd64
+          echo 'eb244cbafcc157dff60cf68693c14c9a75c4e6e6fedaf9cd71c58117cb93e3fa  kind-linux-amd64' | sha256sum --check
+          chmod +x kind-linux-amd64
+          sudo mv kind-linux-amd64 /usr/local/bin/kind
+      - name: Start isolated single-node Kubernetes
+        run: |
+          mkdir -p evidence/ci/kubernetes
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          configuration = {'kind': 'Cluster', 'apiVersion': 'kind.x-k8s.io/v1alpha4', 'nodes': [
+              {'role': 'control-plane', 'extraMounts': [
+                  {'hostPath': str(Path('evidence/ci/kubernetes').resolve()), 'containerPath': '/ba-shared'}]}]}
+          Path('evidence/ci/kind.json').write_text(json.dumps(configuration))
+          PY
+          kind create cluster --name ba-m1 --image kindest/node:v1.35.0 --config evidence/ci/kind.json --wait 120s
+          kind load docker-image ba-m1:${{ github.sha }} --name ba-m1
+      - name: Real Pod replacement and controller-crash proof
+        run: python -m m1.k8s_smoke --allow-disposable-kind --cluster ba-m1 --image ba-m1:${{ github.sha }} --output evidence/ci/kubernetes
+      - name: Capture provenance and failure diagnostics
+        if: always()
+        run: |
+          mkdir -p evidence/ci
+          git rev-parse HEAD > evidence/ci/tested-commit.txt
+          python -m pip freeze > evidence/ci/python-packages.txt
+          kind export logs evidence/ci/kind-logs --name ba-m1 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m1-evidence-${{ github.sha }}
+          path: evidence/ci
+          retention-days: 14
+      - name: Delete disposable cluster
+        if: always()
+        run: kind delete cluster --name ba-m1

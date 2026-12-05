@@ -1,0 +1,88 @@
+name: M1 GPU pilot CPU validation
+on:
+  push:
+    branches: ['main']
+  pull_request:
+    paths: ['m1/**', 'prototype/**', 'tests/**', 'tests_m1/**', 'tests_audit/**', 'tests_gpu/**', 'tests_prognose/**', 'Dockerfile.m1', 'Dockerfile.m1.gpu',
+            'requirements-m1-gpu.lock', '.dockerignore', '.github/workflows/m1-gpu.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: m1-gpu-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  cpu-and-image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Archive exact source and unchanged audit identities
+        run: |
+          mkdir -p /tmp/m1-gpu-artifact
+          git archive --format=tar HEAD > /tmp/m1-gpu-artifact/source.tar
+          git rev-parse HEAD > /tmp/m1-gpu-artifact/source-commit.txt
+          git diff --exit-code 5e00112d3c3350874b8f00409a33ad1e548bae2b -- tests_audit Dockerfile.m1 m1/k8s_smoke.py m1/training.py m1/validation.py
+          sha256sum tests_audit/*.py > /tmp/m1-gpu-artifact/audit-sha256.txt
+      - name: Install the CPU-only controller test environment
+        run: python -m pip install 'torch==2.10.0' --index-url https://download.pytorch.org/whl/cpu
+      - name: Analytic, M1, unchanged audit and GPU-orchestration CPU tests
+        run: |
+          set -o pipefail
+          for suite in tests tests_m1 tests_audit tests_gpu; do
+            python -m unittest discover -s "$suite" -v 2>&1 | tee "/tmp/m1-gpu-artifact/$suite.log"
+          done
+          python -m compileall -q m1 tests tests_m1 tests_audit tests_gpu
+          echo passed > /tmp/m1-gpu-artifact/compileall.txt
+      - name: Real CPU process proof, four checkpoint boundaries
+        run: |
+          set -o pipefail
+          python -m m1.proof --output /tmp/m1-gpu-artifact/cpu-process 2>&1 | tee /tmp/m1-gpu-artifact/cpu-process.log
+      - name: Build the locked CUDA image, without GPU access
+        run: |
+          set -o pipefail
+          docker build --platform linux/amd64 -f Dockerfile.m1.gpu --build-arg M1_SOURCE_COMMIT="$(git rev-parse HEAD)" -t ba-m1-gpu:ci . 2>&1 | tee /tmp/m1-gpu-artifact/gpu-image-build.log
+          docker image inspect ba-m1-gpu:ci > /tmp/m1-gpu-artifact/gpu-image-inspect.json
+          docker run --rm --entrypoint cat ba-m1-gpu:ci /opt/m1-gpu-packages.txt > /tmp/m1-gpu-artifact/gpu-packages.txt
+      - name: Numeric non-root user, CUDA build import, no false GPU success
+        run: |
+          set -o pipefail
+          docker run --rm --user "$(id -u):$(id -g)" --entrypoint python ba-m1-gpu:ci -c '
+          import getpass,json,os,platform,torch
+          from m1.gpu_runtime import collect_profile
+          assert os.getuid() != 0 and getpass.getuser() == "ba-m1"
+          assert platform.python_version() == "3.13.5"
+          assert str(torch.__version__) == "2.10.0+cu128" and torch.version.cuda == "12.8"
+          assert not torch.cuda.is_available()
+          try:
+              collect_profile()
+          except RuntimeError as exc:
+              assert "CPU fallback prohibited" in str(exc)
+          else:
+              raise AssertionError("a CPU-only runner must not pass the GPU probe")
+          print(json.dumps({"image_import": "passed", "cpu_fallback_rejected": True, "gpu_training_tested": False}))
+          ' 2>&1 | tee /tmp/m1-gpu-artifact/image-import.jsonl
+      - name: Disposable kind API validation (no GPU Pod starts)
+        run: |
+          set -o pipefail
+          curl --fail --location --retry 3 --connect-timeout 10 --max-time 120 -o /tmp/kind https://github.com/kubernetes-sigs/kind/releases/download/v0.31.0/kind-linux-amd64
+          echo "eb244cbafcc157dff60cf68693c14c9a75c4e6e6fedaf9cd71c58117cb93e3fa  /tmp/kind" | sha256sum --check
+          chmod +x /tmp/kind
+          timeout 240 /tmp/kind create cluster --name ba-m1-gpu-api --image kindest/node:v1.35.0 --wait 120s
+          python -m tests_gpu.kube_api_probe --context kind-ba-m1-gpu-api --output /tmp/m1-gpu-artifact/kube-api --execute-disposable-kind 2>&1 | tee /tmp/m1-gpu-artifact/kube-api.log
+      - name: Delete only this disposable CI cluster
+        if: always()
+        run: |
+          if test -x /tmp/kind; then timeout 120 /tmp/kind delete cluster --name ba-m1-gpu-api; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m1-gpu-validation-${{ github.sha }}
+          path: /tmp/m1-gpu-artifact
+          retention-days: 30

@@ -1,0 +1,42 @@
+test_accepted_barrier_stops_progress_without_controller (test_process_safety.ProcessSafetyTests.test_accepted_barrier_stops_progress_without_controller) ... ok
+test_corrupted_resume_payload_never_executes_next_update (test_process_safety.ProcessSafetyTests.test_corrupted_resume_payload_never_executes_next_update) ... ok
+test_first_process_does_not_initialize_without_grant (test_process_safety.ProcessSafetyTests.test_first_process_does_not_initialize_without_grant) ... ok
+test_job_template_safety_contract (test_protocol.ManifestTests.test_job_template_safety_contract) ... ok
+test_suspend_patch_has_uid_and_version_preconditions (test_protocol.ManifestTests.test_suspend_patch_has_uid_and_version_preconditions) ... ok
+test_accepted_barrier_has_no_local_timeout (test_protocol.ProtocolTests.test_accepted_barrier_has_no_local_timeout) ... ok
+test_api_failure_never_means_pod_disappeared (test_protocol.ProtocolTests.test_api_failure_never_means_pod_disappeared) ... ok
+test_contract_epoch_failure_and_terminal_record_are_immutable (test_protocol.ProtocolTests.test_contract_epoch_failure_and_terminal_record_are_immutable) ... ok
+test_deadline_is_not_reset_by_resume (test_protocol.ProtocolTests.test_deadline_is_not_reset_by_resume) ... ok
+test_delayed_observation_of_timely_completion (test_protocol.ProtocolTests.test_delayed_observation_of_timely_completion) ... ok
+test_duplicate_or_replaced_pod_fails_closed (test_protocol.ProtocolTests.test_duplicate_or_replaced_pod_fails_closed) ... ok
+test_expired_ready_cannot_be_accepted (test_protocol.ProtocolTests.test_expired_ready_cannot_be_accepted) ... ok
+test_failure_intent_wins_over_late_success (test_protocol.ProtocolTests.test_failure_intent_wins_over_late_success) ... ok
+test_intent_is_persisted_before_suspend_side_effect (test_protocol.ProtocolTests.test_intent_is_persisted_before_suspend_side_effect) ... ok
+test_no_resume_until_previous_attempt_is_gone (test_protocol.ProtocolTests.test_no_resume_until_previous_attempt_is_gone) ... ok
+test_no_suspend_before_ready_and_acceptance (test_protocol.ProtocolTests.test_no_suspend_before_ready_and_acceptance) ... ok
+test_ready_expiry_aborts_only_before_acceptance (test_protocol.ProtocolTests.test_ready_expiry_aborts_only_before_acceptance) ... ok
+test_second_controller_cannot_enter_reconciliation (test_protocol.ProtocolTests.test_second_controller_cannot_enter_reconciliation) ... ok
+test_wrong_ack_identity_never_changes_state (test_protocol.ProtocolTests.test_wrong_ack_identity_never_changes_state) ... ok
+test_actual_intervals_are_integrated (test_telemetry.TelemetryTests.test_actual_intervals_are_integrated) ... ok
+test_long_gaps_are_not_bridged (test_telemetry.TelemetryTests.test_long_gaps_are_not_bridged) ... ok
+test_missing_samples_are_not_interpolated (test_telemetry.TelemetryTests.test_missing_samples_are_not_interpolated) ... ok
+test_nonincreasing_timestamps_rejected (test_telemetry.TelemetryTests.test_nonincreasing_timestamps_rejected) ... ok
+test_unsupported_sensor_is_not_zero (test_telemetry.TelemetryTests.test_unsupported_sensor_is_not_zero) ... ok
+test_checkpoint_cannot_be_overwritten (test_training.CheckpointTests.test_checkpoint_cannot_be_overwritten) ... ok
+test_manifest_corruption (test_training.CheckpointTests.test_manifest_corruption) ... ok
+test_manifest_round_trip (test_training.CheckpointTests.test_manifest_round_trip) ... ok
+test_path_traversal_rejected (test_training.CheckpointTests.test_path_traversal_rejected) ... ok
+test_payload_corruption (test_training.CheckpointTests.test_payload_corruption) ... ok
+test_payload_symlink_rejected (test_training.CheckpointTests.test_payload_symlink_rejected) ... ok
+test_payload_truncation (test_training.CheckpointTests.test_payload_truncation) ... ok
+test_payload_without_manifest_is_not_checkpoint (test_training.CheckpointTests.test_payload_without_manifest_is_not_checkpoint) ... ok
+test_wrong_run_is_rejected (test_training.CheckpointTests.test_wrong_run_is_rejected) ... ok
+test_configuration_validation (test_training.TrainingTests.test_configuration_validation) ... ok
+test_every_safe_boundary_0_through_32_resumes_exactly (test_training.TrainingTests.test_every_safe_boundary_0_through_32_resumes_exactly) ... ok
+test_invalid_states_rejected_before_update_or_state_mutation (test_training.TrainingTests.test_invalid_states_rejected_before_update_or_state_mutation) ... ok
+test_restore_does_not_alias_checkpoint (test_training.TrainingTests.test_restore_does_not_alias_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 14.789s
+
+OK

@@ -1,0 +1,10 @@
+FROM python:3.13.5-slim-bookworm
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 CUBLAS_WORKSPACE_CONFIG=:4096:8
+# Kubernetes may use an arbitrary non-root UID without a passwd entry.
+# Keep cache/home paths writable without changing UID or enabling privileges.
+ENV USER=ba-m1 LOGNAME=ba-m1 HOME=/tmp TORCHINDUCTOR_CACHE_DIR=/tmp/ba-m1-inductor
+RUN python -m pip install --no-cache-dir torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+WORKDIR /app
+COPY m1 /app/m1
+USER 1000:1000
+ENTRYPOINT ["python", "-m", "m1.worker"]

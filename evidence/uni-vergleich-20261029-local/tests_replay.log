@@ -1,0 +1,19 @@
+test_scalar_costs_and_pessimistic_gate_match_replay (test_live_carbon.LiveReplayTests.test_scalar_costs_and_pessimistic_gate_match_replay) ... ok
+test_hourly_proxy_weights_used_types_and_skips_excluded (test_trace_replay.CarbonIntensityTests.test_hourly_proxy_weights_used_types_and_skips_excluded) ... ok
+test_forecasts_are_deterministic_per_issue_time (test_trace_replay.ForecastTests.test_forecasts_are_deterministic_per_issue_time) ... ok
+test_persistence_uses_only_values_known_at_issue (test_trace_replay.ForecastTests.test_persistence_uses_only_values_known_at_issue) ... ok
+test_release_slots_start_on_full_hours_with_history (test_trace_replay.ForecastTests.test_release_slots_start_on_full_hours_with_history) ... ok
+test_revised_forecast_keeps_the_error_of_a_target_hour_across_issues (test_trace_replay.ForecastTests.test_revised_forecast_keeps_the_error_of_a_target_hour_across_issues) ... ok
+test_committed_resume_keeps_the_resume_slot_of_the_pause_decision (test_trace_replay.OnlinePolicyTests.test_committed_resume_keeps_the_resume_slot_of_the_pause_decision) ... ok
+test_conservative_d_equals_c_when_the_gate_blocks_every_pause (test_trace_replay.OnlinePolicyTests.test_conservative_d_equals_c_when_the_gate_blocks_every_pause) ... ok
+test_d_follows_the_oracle_under_a_perfect_forecast (test_trace_replay.OnlinePolicyTests.test_d_follows_the_oracle_under_a_perfect_forecast) ... ok
+test_gate_blocks_a_pause_inside_the_forecast_band (test_trace_replay.OnlinePolicyTests.test_gate_blocks_a_pause_inside_the_forecast_band) ... ok
+test_gate_is_a_no_op_without_forecast_uncertainty (test_trace_replay.OnlinePolicyTests.test_gate_is_a_no_op_without_forecast_uncertainty) ... ok
+test_noisy_forecasts_keep_deadline_and_budget_and_never_beat_the_oracle (test_trace_replay.OnlinePolicyTests.test_noisy_forecasts_keep_deadline_and_budget_and_never_beat_the_oracle) ... ok
+test_policies_match_the_prototype_on_random_instances (test_trace_replay.PrototypeEquivalenceTests.test_policies_match_the_prototype_on_random_instances) ... ok
+test_value_function_equals_prototype_optimum_from_release (test_trace_replay.PrototypeEquivalenceTests.test_value_function_equals_prototype_optimum_from_release) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.977s
+
+OK

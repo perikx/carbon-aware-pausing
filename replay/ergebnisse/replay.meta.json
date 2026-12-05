@@ -1,0 +1,26 @@
+{
+  "trace": "research/data/ci_de_2018_2020_hourly.csv",
+  "release_every_h": 3,
+  "jobs_per_cell": 8734,
+  "energy_models": {
+    "zurechenbar": {
+      "name": "zurechenbar",
+      "work_kwh": 0.4177,
+      "idle_kwh": 0.0,
+      "transition_kwh": 0.00033944444444444446
+    },
+    "knoten-gpu": {
+      "name": "knoten-gpu",
+      "work_kwh": 0.397,
+      "idle_kwh": 0.0207,
+      "transition_kwh": 0.00033944444444444446
+    },
+    "knoten-pc-annahme": {
+      "name": "knoten-pc-annahme",
+      "work_kwh": 0.44,
+      "idle_kwh": 0.08,
+      "transition_kwh": 0.00033944444444444446
+    }
+  },
+  "fixed_window_slots": 6
+}

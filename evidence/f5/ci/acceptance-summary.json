@@ -1,0 +1,84 @@
+{
+  "run_id": 36928852655,
+  "job_id": 110592826373,
+  "head_commit": "975bbf3edf1a2848f8332e885411b2c01e59166b",
+  "checkout_merge_commit": "eb70622ca8f043d604d53cfe4e80a599067d6b02",
+  "conclusion": "success",
+  "artifact_id": 11194748020,
+  "artifact_sha256": "6dc5ba26670b44d28e62f92f3483b57eeeea32bfb937055047668d872e9c273e",
+  "code_sha256": "6aea65dc640c7cae8dc1f2529be1941a914769f19ed6ba5667cf111ce6ad0982",
+  "counts": {
+    "analytical-tests": 13,
+    "m1-tests": 87,
+    "audit-regressions": 9
+  },
+  "total_test_methods": 109,
+  "kubernetes_version": "v1.35.0",
+  "image_id": "sha256:d75da71c8308d3c4cb40ea1c88115b6b5406cceae1b4b4dd301ecad24f5ce1fc",
+  "kubernetes_comparisons": {
+    "pause": {
+      "state_exact": true,
+      "updates_exact": true,
+      "tensor_count": 35,
+      "updates": 32,
+      "logical_positions": 192,
+      "pause_at": 8,
+      "attempts": [
+        {
+          "epoch": 1,
+          "start_step": 0,
+          "uid": "dde6612f-8fb5-4436-b00f-e164730e0583"
+        },
+        {
+          "epoch": 2,
+          "start_step": 8,
+          "uid": "f10971ed-9fd1-489a-b79b-f9fa9dc63ce8"
+        }
+      ]
+    },
+    "crash": {
+      "state_exact": true,
+      "updates_exact": true,
+      "tensor_count": 35,
+      "updates": 32,
+      "logical_positions": 192,
+      "pause_at": 13,
+      "attempts": [
+        {
+          "epoch": 1,
+          "start_step": 0,
+          "uid": "e562185f-f92c-4f18-bb25-2b881ba7973d"
+        },
+        {
+          "epoch": 2,
+          "start_step": 13,
+          "uid": "b736b925-3b37-444a-8aec-9ca0efe9545a"
+        }
+      ]
+    }
+  },
+  "raw_artifact_rechecked_locally": true,
+  "actual_gpu_run": false,
+  "energy_measured": false,
+  "scope": "single-node kind CPU correctness smoke only; not distributed fault tolerance or emissions benchmark",
+  "workflow_url": "https://github.com/perikx/BA/actions/runs/36928852655",
+  "preceding_failed_run_id": 36927871502,
+  "preceding_failure": "Missing username for numeric UID 1001 during PyTorch initialization; fixed in Dockerfile.m1 without privilege escalation.",
+  "local_test_methods": 96,
+  "process_proof": {
+    "processes": 9,
+    "pause_steps": [
+      1,
+      8,
+      13,
+      31
+    ],
+    "each": {
+      "tensor_count": 35,
+      "updates": 32,
+      "logical_positions": 192,
+      "state_exact": true,
+      "updates_exact": true
+    }
+  }
+}

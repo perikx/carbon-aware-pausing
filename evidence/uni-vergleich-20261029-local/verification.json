@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-29",
+  "suites": [
+    {
+      "suite": "tests",
+      "tests": 23,
+      "seconds": 0.337,
+      "python": "3.12.3",
+      "passed": true,
+      "log": "D:\\Desktop\\BA\\tmp\\uni-vergleich-20261029-verification\\3.12.3\\tests.log"
+    },
+    {
+      "suite": "tests_prognose",
+      "tests": 25,
+      "seconds": 0.08,
+      "python": "3.12.3",
+      "passed": true,
+      "log": "D:\\Desktop\\BA\\tmp\\uni-vergleich-20261029-verification\\3.12.3\\tests_prognose.log"
+    },
+    {
+      "suite": "tests_replay",
+      "tests": 14,
+      "seconds": 0.977,
+      "python": "3.12.3",
+      "passed": true,
+      "log": "D:\\Desktop\\BA\\tmp\\uni-vergleich-20261029-verification\\3.12.3\\tests_replay.log"
+    },
+    {
+      "suite": "tests_m1",
+      "tests": 104,
+      "seconds": 79.075,
+      "python": "3.12.3",
+      "passed": true,
+      "log": "D:\\Desktop\\BA\\tmp\\uni-vergleich-20261029-verification\\3.12.3\\tests_m1.log"
+    },
+    {
+      "suite": "tests_audit",
+      "tests": 9,
+      "seconds": 3.343,
+      "python": "3.12.3",
+      "passed": true,
+      "log": "D:\\Desktop\\BA\\tmp\\uni-vergleich-20261029-verification\\3.12.3\\tests_audit.log"
+    },
+    {
+      "suite": "tests_messung",
+      "tests": 32,
+      "seconds": 9.855,
+      "python": "3.12.3",
+      "passed": true,
+      "log": "D:\\Desktop\\BA\\tmp\\uni-vergleich-20261029-verification\\3.12.3\\tests_messung.log"
+    },
+    {
+      "suite": "tests_workload",
+      "tests": 23,
+      "seconds": 243.042,
+      "python": "3.12.3",
+      "passed": true,
+      "log": "D:\\Desktop\\BA\\tmp\\uni-vergleich-20261029-verification\\3.12.3\\tests_workload.log"
+    },
+    {
+      "suite": "tests_gpu",
+      "tests": 104,
+      "seconds": 18.162,
+      "python": "3.13.5",
+      "passed": true,
+      "log": "D:\\Desktop\\BA\\tmp\\uni-vergleich-20261029-verification\\3.13.5\\tests_gpu.log"
+    }
+  ],
+  "total_tests": 334.0,
+  "shell_files": 11,
+  "shell_failures": 0,
+  "compileall": 0,
+  "limitations": "Local CPU tests; mocked GPU and Kubernetes APIs. No Docker image build, GPU, live cluster, server access or carbon savings measurement.",
+  "commit": "2caa879d4eaeae51aa6d5c7b9d11e7f47ba6ab20",
+  "bundle_sha256": "58897EFFC5B5DF6574B69BB8984B6D6E3E360400A30AE6489C27373EE0F16D26",
+  "bundle_clone_verified": true
+}

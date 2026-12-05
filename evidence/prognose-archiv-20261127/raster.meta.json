@@ -1,0 +1,127 @@
+{
+ "basis_utc": "2026-10-22T11:00:00+00:00",
+ "stunden": 868,
+ "latest_interpoliert": 1,
+ "prognose_alter_h": {
+  "0": 1,
+  "1": 866,
+  "2": 1
+ },
+ "prognose_gehaltene_werte": 1,
+ "energy_charts_dateien": [
+  {
+   "file": "public_power_2026-10-21.json",
+   "bytes": 100561,
+   "sha256": "54fc584914bf97d1e124a81a71d70b9d524580e8ed3be4d61af371cab4e81f89"
+  },
+  {
+   "file": "public_power_2026-10-28.json",
+   "bytes": 100082,
+   "sha256": "9402d770378fd391efd2cf594105ba4676d6b59ecf19e52ac16ef99ca48b364a"
+  },
+  {
+   "file": "public_power_2026-11-04.json",
+   "bytes": 101188,
+   "sha256": "0ea01aeb63365b36333196629a1b95ceafa75d7b20267a789c6a99436009fbec"
+  },
+  {
+   "file": "public_power_2026-11-11.json",
+   "bytes": 100621,
+   "sha256": "c16c1bc4f8ece6cd1532451f7584df751c1bc791f11f98e83f9896802b9307e3"
+  },
+  {
+   "file": "public_power_2026-11-18.json",
+   "bytes": 100516,
+   "sha256": "70ea8e85588762e31f3a14cb778d526ef0cd2db5260eeb6e6d7a5a4030ffe7be"
+  },
+  {
+   "file": "public_power_2026-11-25.json",
+   "bytes": 38669,
+   "sha256": "e30a94973993fc07ce251c039e47f9e4ad90c51676a8359c71d24bdd3d836579"
+  }
+ ],
+ "energiemodelle": {
+  "knoten-gpu": {
+   "name": "knoten-gpu",
+   "work_kwh": 0.4025,
+   "idle_kwh": 0.0073,
+   "transition_kwh": 0.0004111111111111111
+  },
+  "knoten-pc": {
+   "name": "knoten-pc",
+   "work_kwh": 0.4363,
+   "idle_kwh": 0.0788,
+   "transition_kwh": 0.0006305555555555555
+  },
+  "job-pc": {
+   "name": "job-pc",
+   "work_kwh": 0.4363,
+   "idle_kwh": 0.0,
+   "transition_kwh": 0.0006305555555555555
+  }
+ },
+ "band_g_per_kwh": 30.0,
+ "max_pausen": 1,
+ "seeds": [
+  20261127,
+  20261128,
+  20261129,
+  20261130,
+  20261131,
+  20261132,
+  20261133,
+  20261134,
+  20261135,
+  20261136
+ ],
+ "rangkorrelation": [
+  {
+   "referenz": "proxy-ipcc",
+   "fenster_h": 6,
+   "n": 861,
+   "median": 0.8285714285714287,
+   "mittel": 0.5702671312427411,
+   "p10": -0.4285714285714286
+  },
+  {
+   "referenz": "proxy-ipcc",
+   "fenster_h": 12,
+   "n": 855,
+   "median": 0.8111888111888113,
+   "mittel": 0.6670756144440356,
+   "p10": 0.09370629370629376
+  },
+  {
+   "referenz": "proxy-ipcc",
+   "fenster_h": 24,
+   "n": 843,
+   "median": 0.8234782608695651,
+   "mittel": 0.7674990974263758,
+   "p10": 0.4681739130434782
+  },
+  {
+   "referenz": "em-latest",
+   "fenster_h": 6,
+   "n": 861,
+   "median": 0.8285714285714287,
+   "mittel": 0.6593993695038992,
+   "p10": -0.08571428571428573
+  },
+  {
+   "referenz": "em-latest",
+   "fenster_h": 12,
+   "n": 855,
+   "median": 0.8391608391608393,
+   "mittel": 0.7434179855232488,
+   "p10": 0.34545454545454557
+  },
+  {
+   "referenz": "em-latest",
+   "fenster_h": 24,
+   "n": 843,
+   "median": 0.8652173913043478,
+   "mittel": 0.8121470937129298,
+   "p10": 0.5756521739130436
+  }
+ ]
+}

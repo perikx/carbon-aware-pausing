@@ -1,0 +1,17 @@
+# Kleinster GPU-Test in Kubernetes: ein Pod fordert eine GPU an und ruft
+# nvidia-smi auf. Klappt das, sind Runtime, Device Plugin und Treiber ok.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: gpu-hallo
+  namespace: default
+spec:
+  restartPolicy: Never
+  runtimeClassName: nvidia
+  containers:
+  - name: cuda
+    image: nvcr.io/nvidia/cuda:12.8.1-base-ubuntu24.04
+    command: ["nvidia-smi", "--query-gpu=uuid,name,driver_version,memory.total", "--format=csv"]
+    resources:
+      limits:
+        nvidia.com/gpu: 1

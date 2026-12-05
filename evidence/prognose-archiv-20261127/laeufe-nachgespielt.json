@@ -1,0 +1,2237 @@
+{
+ "entscheidungen": [
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "start-only",
+   "zeit": 1794001931.5669303,
+   "start": true,
+   "slots": 7,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "start_only",
+   "offset_protokoll": 0,
+   "aktion_archiv": "run",
+   "grund_archiv": "start_only",
+   "offset_archiv": 0,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "pausiert",
+   "zeit": 1794023742.7866783,
+   "start": true,
+   "slots": 7,
+   "aktion_protokoll": "wait",
+   "grund_protokoll": "start_only",
+   "offset_protokoll": 3,
+   "aktion_archiv": "wait",
+   "grund_archiv": "start_only",
+   "offset_archiv": 3,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "pausiert",
+   "zeit": 1794038142.7868335,
+   "start": false,
+   "slots": 6,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "pausiert",
+   "zeit": 1794041742.7907152,
+   "start": false,
+   "slots": 5,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "pausiert",
+   "zeit": 1794045342.7939348,
+   "start": false,
+   "slots": 4,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "pausiert",
+   "zeit": 1794048942.7976377,
+   "start": false,
+   "slots": 3,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "pausiert",
+   "zeit": 1794052542.8025548,
+   "start": false,
+   "slots": 2,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "pausiert",
+   "zeit": 1794056142.8050792,
+   "start": false,
+   "slots": 1,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "start-only",
+   "zeit": 1794348335.9643018,
+   "start": true,
+   "slots": 7,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "start_only",
+   "offset_protokoll": 0,
+   "aktion_archiv": "run",
+   "grund_archiv": "start_only",
+   "offset_archiv": 0,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "pausiert",
+   "zeit": 1794370073.6678174,
+   "start": true,
+   "slots": 7,
+   "aktion_protokoll": "wait",
+   "grund_protokoll": "start_only",
+   "offset_protokoll": 2,
+   "aktion_archiv": "wait",
+   "grund_archiv": "start_only",
+   "offset_archiv": 2,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 5.210553637742976
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "pausiert",
+   "zeit": 1794380873.6717875,
+   "start": false,
+   "slots": 6,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 6.473698013888452
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "pausiert",
+   "zeit": 1794384473.6738083,
+   "start": false,
+   "slots": 5,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 2.6052718263864563
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "pausiert",
+   "zeit": 1794388073.679992,
+   "start": false,
+   "slots": 4,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 1.8684222244554007
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "pausiert",
+   "zeit": 1794391673.680746,
+   "start": false,
+   "slots": 3,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 3.6052660449346376
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "pausiert",
+   "zeit": 1794395273.6835713,
+   "start": false,
+   "slots": 2,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 1.868421230183742
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "pausiert",
+   "zeit": 1794398873.6845949,
+   "start": false,
+   "slots": 1,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 1.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "start-only",
+   "zeit": 1794552115.7642949,
+   "start": true,
+   "slots": 14,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "start_only",
+   "offset_protokoll": 0,
+   "aktion_archiv": "run",
+   "grund_archiv": "start_only",
+   "offset_archiv": 0,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794602913.8550093,
+   "start": true,
+   "slots": 14,
+   "aktion_protokoll": "wait",
+   "grund_protokoll": "start_only",
+   "offset_protokoll": 3,
+   "aktion_archiv": "wait",
+   "grund_archiv": "start_only",
+   "offset_archiv": 3,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794617313.8583992,
+   "start": false,
+   "slots": 14,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794620913.8628438,
+   "start": false,
+   "slots": 13,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794624513.8683088,
+   "start": false,
+   "slots": 12,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794628113.872891,
+   "start": false,
+   "slots": 11,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794631713.8735526,
+   "start": false,
+   "slots": 10,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794635313.8804502,
+   "start": false,
+   "slots": 9,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794638913.8824778,
+   "start": false,
+   "slots": 8,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794642513.8859344,
+   "start": false,
+   "slots": 7,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794646113.8930075,
+   "start": false,
+   "slots": 6,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794649713.8985062,
+   "start": false,
+   "slots": 5,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794653313.9010463,
+   "start": false,
+   "slots": 4,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794656913.90534,
+   "start": false,
+   "slots": 3,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794660513.9110603,
+   "start": false,
+   "slots": 2,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "zeit": 1794664113.9161022,
+   "start": false,
+   "slots": 1,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "start-only",
+   "zeit": 1794718209.8855252,
+   "start": true,
+   "slots": 15,
+   "aktion_protokoll": "wait",
+   "grund_protokoll": "start_only",
+   "offset_protokoll": 6,
+   "aktion_archiv": "wait",
+   "grund_archiv": "start_only",
+   "offset_archiv": 6,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794790334.2176483,
+   "start": true,
+   "slots": 15,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "start_only",
+   "offset_protokoll": 0,
+   "aktion_archiv": "run",
+   "grund_archiv": "start_only",
+   "offset_archiv": 0,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794793934.3171444,
+   "start": false,
+   "slots": 14,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794797534.3499806,
+   "start": false,
+   "slots": 13,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794801134.4315693,
+   "start": false,
+   "slots": 12,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794804734.468942,
+   "start": false,
+   "slots": 11,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794808334.4957356,
+   "start": false,
+   "slots": 10,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794811934.5981016,
+   "start": false,
+   "slots": 9,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794815534.6224217,
+   "start": false,
+   "slots": 8,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794819134.6524217,
+   "start": false,
+   "slots": 7,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794822734.6701107,
+   "start": false,
+   "slots": 6,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794826334.7197068,
+   "start": false,
+   "slots": 5,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794829934.81898,
+   "start": false,
+   "slots": 4,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794833534.9087107,
+   "start": false,
+   "slots": 3,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794837134.963614,
+   "start": false,
+   "slots": 2,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": false,
+   "max_abweichung_g": 0.0
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "zeit": 1794840735.0395472,
+   "start": false,
+   "slots": 1,
+   "aktion_protokoll": "run",
+   "grund_protokoll": "nominal_continue",
+   "offset_protokoll": null,
+   "aktion_archiv": "run",
+   "grund_archiv": "nominal_continue",
+   "offset_archiv": null,
+   "gleiche_ausgabe": true,
+   "max_abweichung_g": 0.0
+  }
+ ],
+ "gegenrechnung": [
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "start-only",
+   "modus": "start-only",
+   "variante": "wie im Lauf",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.007596887741471293,
+    "work_kwh": 0.397,
+    "idle_kwh": 0.0207,
+    "transition_kwh": 0.00034,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 30,
+    "max_age_seconds": 7200,
+    "joint_start": false
+   },
+   "freigabe": 1794001931.5669303,
+   "frist": 1794045130.0323763,
+   "start_protokoll": 1794001931.5669303,
+   "start_gegenrechnung": 1794001931.5669303,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794001931.5669303,
+     "action": "run",
+     "reason": "start_only",
+     "remaining_slots": 7,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 0
+    }
+   ],
+   "segmente": [
+    [
+     1794001931.5669303,
+     1794023531.7978456
+    ]
+   ],
+   "abschluss": 1794023531.7978456,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "pausiert",
+   "modus": "d-vorsichtig",
+   "variante": "wie im Lauf",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.007596887741471293,
+    "work_kwh": 0.397,
+    "idle_kwh": 0.0207,
+    "transition_kwh": 0.00034,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 30,
+    "max_age_seconds": 7200,
+    "joint_start": false
+   },
+   "freigabe": 1794023742.7866783,
+   "frist": 1794066941.2451448,
+   "start_protokoll": 1794034542.7866783,
+   "start_gegenrechnung": 1794034542.7866783,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794023742.7866783,
+     "action": "wait",
+     "reason": "start_only",
+     "remaining_slots": 7,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 3
+    },
+    {
+     "at": 1794038142.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 6,
+     "continue_g": 1213.7169389013006,
+     "pause_g": 1236.279270702125,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794041742.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 5,
+     "continue_g": 1006.6270416480493,
+     "pause_g": 1036.8974604448092,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794045342.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 4,
+     "continue_g": 806.0712394059688,
+     "pause_g": 838.9839844143391,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794048942.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 3,
+     "continue_g": 609.5134882849284,
+     "pause_g": 641.1406072851698,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794052542.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 2,
+     "continue_g": 412.4784638454485,
+     "pause_g": 440.3465967657496,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794056142.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 1,
+     "continue_g": 211.44550274674893,
+     "pause_g": 229.82374825343513,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    }
+   ],
+   "segmente": [
+    [
+     1794034542.7866783,
+     1794038142.7866783
+    ],
+    [
+     1794038142.7866783,
+     1794041742.7866783
+    ],
+    [
+     1794041742.7866783,
+     1794045342.7866783
+    ],
+    [
+     1794045342.7866783,
+     1794048942.7866783
+    ],
+    [
+     1794048942.7866783,
+     1794052542.7866783
+    ],
+    [
+     1794052542.7866783,
+     1794056142.7866783
+    ],
+    [
+     1794056142.7866783,
+     1794056143.0297787
+    ]
+   ],
+   "abschluss": 1794056143.0297787,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261106-162631",
+   "arm": "pausiert",
+   "modus": "d-vorsichtig",
+   "variante": "joint_start",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.007596887741471293,
+    "work_kwh": 0.397,
+    "idle_kwh": 0.0207,
+    "transition_kwh": 0.00034,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 30,
+    "max_age_seconds": 7200,
+    "joint_start": true
+   },
+   "freigabe": 1794023742.7866783,
+   "frist": 1794066941.2451448,
+   "start_protokoll": 1794034542.7866783,
+   "start_gegenrechnung": 1794034542.7866783,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794023742.7866783,
+     "action": "wait",
+     "reason": "start_only",
+     "remaining_slots": 7,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": 1465.7315769134168,
+     "joint_g": 1465.731576913417,
+     "offset": 3
+    },
+    {
+     "at": 1794038142.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 6,
+     "continue_g": 1213.7169389013006,
+     "pause_g": 1236.279270702125,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794041742.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 5,
+     "continue_g": 1006.6270416480493,
+     "pause_g": 1036.8974604448092,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794045342.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 4,
+     "continue_g": 806.0712394059688,
+     "pause_g": 838.9839844143391,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794048942.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 3,
+     "continue_g": 609.5134882849284,
+     "pause_g": 641.1406072851698,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794052542.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 2,
+     "continue_g": 412.4784638454485,
+     "pause_g": 440.3465967657496,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794056142.7866783,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 1,
+     "continue_g": 211.44550274674893,
+     "pause_g": 229.82374825343513,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    }
+   ],
+   "segmente": [
+    [
+     1794034542.7866783,
+     1794038142.7866783
+    ],
+    [
+     1794038142.7866783,
+     1794041742.7866783
+    ],
+    [
+     1794041742.7866783,
+     1794045342.7866783
+    ],
+    [
+     1794045342.7866783,
+     1794048942.7866783
+    ],
+    [
+     1794048942.7866783,
+     1794052542.7866783
+    ],
+    [
+     1794052542.7866783,
+     1794056142.7866783
+    ],
+    [
+     1794056142.7866783,
+     1794056143.0297787
+    ]
+   ],
+   "abschluss": 1794056143.0297787,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "start-only",
+   "modus": "start-only",
+   "variante": "wie im Lauf",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.007620666857650107,
+    "work_kwh": 0.397,
+    "idle_kwh": 0.0207,
+    "transition_kwh": 0.00034,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 30,
+    "max_age_seconds": 7200,
+    "joint_start": false
+   },
+   "freigabe": 1794348335.9643018,
+   "frist": 1794391534.4186885,
+   "start_protokoll": 1794348335.9643018,
+   "start_gegenrechnung": 1794348335.9643018,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794348335.9643018,
+     "action": "run",
+     "reason": "start_only",
+     "remaining_slots": 7,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 0
+    }
+   ],
+   "segmente": [
+    [
+     1794348335.9643018,
+     1794369935.982443
+    ]
+   ],
+   "abschluss": 1794369935.982443,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "pausiert",
+   "modus": "d-vorsichtig",
+   "variante": "wie im Lauf",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.007620666857650107,
+    "work_kwh": 0.397,
+    "idle_kwh": 0.0207,
+    "transition_kwh": 0.00034,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 30,
+    "max_age_seconds": 7200,
+    "joint_start": false
+   },
+   "freigabe": 1794370073.6678174,
+   "frist": 1794413272.122272,
+   "start_protokoll": 1794377273.6678174,
+   "start_gegenrechnung": 1794377273.6678174,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794370073.6678174,
+     "action": "wait",
+     "reason": "start_only",
+     "remaining_slots": 7,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 2
+    },
+    {
+     "at": 1794380873.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 6,
+     "continue_g": 1235.4027447634558,
+     "pause_g": 1239.7729623213122,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794384473.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 5,
+     "continue_g": 1024.5961310059804,
+     "pause_g": 1033.2488586831332,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794388073.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 4,
+     "continue_g": 814.8997103697673,
+     "pause_g": 829.0326253558408,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794391673.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 3,
+     "continue_g": 609.6111448667771,
+     "pause_g": 625.0826269820591,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794395273.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 2,
+     "continue_g": 406.5539862425246,
+     "pause_g": 421.12975069099633,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794398873.6678174,
+     "action": "run",
+     "reason": "insufficient_deadline_slack",
+     "remaining_slots": null,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    }
+   ],
+   "segmente": [
+    [
+     1794377273.6678174,
+     1794380873.6678174
+    ],
+    [
+     1794380873.6678174,
+     1794384473.6678174
+    ],
+    [
+     1794384473.6678174,
+     1794388073.6678174
+    ],
+    [
+     1794388073.6678174,
+     1794391673.6678174
+    ],
+    [
+     1794391673.6678174,
+     1794395273.6678174
+    ],
+    [
+     1794395273.6678174,
+     1794398873.6678174
+    ],
+    [
+     1794398873.6678174,
+     1794398873.6678174
+    ]
+   ],
+   "abschluss": 1794398873.6678174,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261110-164104",
+   "arm": "pausiert",
+   "modus": "d-vorsichtig",
+   "variante": "joint_start",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.007620666857650107,
+    "work_kwh": 0.397,
+    "idle_kwh": 0.0207,
+    "transition_kwh": 0.00034,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 30,
+    "max_age_seconds": 7200,
+    "joint_start": true
+   },
+   "freigabe": 1794370073.6678174,
+   "frist": 1794413272.122272,
+   "start_protokoll": 1794377273.6678174,
+   "start_gegenrechnung": 1794377273.6678174,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794370073.6678174,
+     "action": "wait",
+     "reason": "start_only",
+     "remaining_slots": 7,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": 1463.8353861846426,
+     "joint_g": 1463.8353861846426,
+     "offset": 2
+    },
+    {
+     "at": 1794380873.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 6,
+     "continue_g": 1235.4027447634558,
+     "pause_g": 1239.7729623213122,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794384473.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 5,
+     "continue_g": 1024.5961310059804,
+     "pause_g": 1033.2488586831332,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794388073.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 4,
+     "continue_g": 814.8997103697673,
+     "pause_g": 829.0326253558408,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794391673.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 3,
+     "continue_g": 609.6111448667771,
+     "pause_g": 625.0826269820591,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794395273.6678174,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 2,
+     "continue_g": 406.5539862425246,
+     "pause_g": 421.12975069099633,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794398873.6678174,
+     "action": "run",
+     "reason": "insufficient_deadline_slack",
+     "remaining_slots": null,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    }
+   ],
+   "segmente": [
+    [
+     1794377273.6678174,
+     1794380873.6678174
+    ],
+    [
+     1794380873.6678174,
+     1794384473.6678174
+    ],
+    [
+     1794384473.6678174,
+     1794388073.6678174
+    ],
+    [
+     1794388073.6678174,
+     1794391673.6678174
+    ],
+    [
+     1794391673.6678174,
+     1794395273.6678174
+    ],
+    [
+     1794395273.6678174,
+     1794398873.6678174
+    ],
+    [
+     1794398873.6678174,
+     1794398873.6678174
+    ]
+   ],
+   "abschluss": 1794398873.6678174,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "start-only",
+   "modus": "start-only",
+   "variante": "wie im Lauf",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.007605796469781632,
+    "work_kwh": 0.436,
+    "idle_kwh": 0.0,
+    "transition_kwh": 0.0007,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 0,
+    "max_age_seconds": 7200,
+    "joint_start": false
+   },
+   "freigabe": 1794552115.7642949,
+   "frist": 1794631314.2360275,
+   "start_protokoll": 1794552115.7642949,
+   "start_gegenrechnung": 1794552115.7642949,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794552115.7642949,
+     "action": "run",
+     "reason": "start_only",
+     "remaining_slots": 14,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 0
+    }
+   ],
+   "segmente": [
+    [
+     1794552115.7642949,
+     1794602515.574602
+    ]
+   ],
+   "abschluss": 1794602515.574602,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "modus": "d-vorsichtig",
+   "variante": "wie im Lauf",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.007605796469781632,
+    "work_kwh": 0.436,
+    "idle_kwh": 0.0,
+    "transition_kwh": 0.0007,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 0,
+    "max_age_seconds": 7200,
+    "joint_start": false
+   },
+   "freigabe": 1794602913.8550093,
+   "frist": 1794682112.3087611,
+   "start_protokoll": 1794613713.8550093,
+   "start_gegenrechnung": 1794613713.8550093,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": {
+    "at": 1794635313.8550093,
+    "resume_at": 1794638913.8550093,
+    "step": 2839938
+   },
+   "entscheidungen": [
+    {
+     "at": 1794602913.8550093,
+     "action": "wait",
+     "reason": "start_only",
+     "remaining_slots": 14,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 3
+    },
+    {
+     "at": 1794617313.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 13,
+     "continue_g": 2061.8108353772373,
+     "pause_g": 2067.117401742361,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794620913.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 12,
+     "continue_g": 1881.4720681074841,
+     "pause_g": 1885.4727344726075,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794624513.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 11,
+     "continue_g": 1723.4348329480415,
+     "pause_g": 1727.1036338526717,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794628113.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 10,
+     "continue_g": 1547.4356980063947,
+     "pause_g": 1550.9385661807776,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794631713.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 9,
+     "continue_g": 1378.1845982241898,
+     "pause_g": 1379.6564309544362,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794635313.8550093,
+     "action": "pause",
+     "reason": "D-vorsichtig",
+     "remaining_slots": 8,
+     "continue_g": 1207.0208662142272,
+     "pause_g": 1205.5080971352143,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 1
+    }
+   ],
+   "segmente": [
+    [
+     1794613713.8550093,
+     1794617313.8550093
+    ],
+    [
+     1794617313.8550093,
+     1794620913.8550093
+    ],
+    [
+     1794620913.8550093,
+     1794624513.8550093
+    ],
+    [
+     1794624513.8550093,
+     1794628113.8550093
+    ],
+    [
+     1794628113.8550093,
+     1794631713.8550093
+    ],
+    [
+     1794631713.8550093,
+     1794635313.8550093
+    ],
+    [
+     1794638913.8550093,
+     1794667713.6749015
+    ]
+   ],
+   "abschluss": 1794667713.6749015,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "modus": "d-vorsichtig",
+   "variante": "joint_start",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.007605796469781632,
+    "work_kwh": 0.436,
+    "idle_kwh": 0.0,
+    "transition_kwh": 0.0007,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 0,
+    "max_age_seconds": 7200,
+    "joint_start": true
+   },
+   "freigabe": 1794602913.8550093,
+   "frist": 1794682112.3087611,
+   "start_protokoll": 1794613713.8550093,
+   "start_gegenrechnung": 1794602913.8550093,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": {
+    "at": 1794628113.8550093,
+    "resume_at": 1794642513.8550093,
+    "step": 3313261
+   },
+   "entscheidungen": [
+    {
+     "at": 1794602913.8550093,
+     "action": "run",
+     "reason": "start_with_pause_plan",
+     "remaining_slots": 14,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": 2220.195099782205,
+     "joint_g": 2201.9456021110523,
+     "offset": 0
+    },
+    {
+     "at": 1794606513.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 13,
+     "continue_g": 2038.531459328781,
+     "pause_g": 2055.6080261963934,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794610113.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 12,
+     "continue_g": 1880.263459328781,
+     "pause_g": 1889.2037667338145,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794613713.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 11,
+     "continue_g": 1715.082191439092,
+     "pause_g": 1719.4386005864862,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794617313.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 10,
+     "continue_g": 1547.7188331992866,
+     "pause_g": 1558.9076013067706,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794620913.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 9,
+     "continue_g": 1369.8301331992866,
+     "pause_g": 1376.9931336014272,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794624513.8550093,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 8,
+     "continue_g": 1208.221365091802,
+     "pause_g": 1211.897332328106,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794628113.8550093,
+     "action": "pause",
+     "reason": "D-vorsichtig",
+     "remaining_slots": 7,
+     "continue_g": 1037.5851890433457,
+     "pause_g": 1032.8669653095972,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 4
+    }
+   ],
+   "segmente": [
+    [
+     1794602913.8550093,
+     1794606513.8550093
+    ],
+    [
+     1794606513.8550093,
+     1794610113.8550093
+    ],
+    [
+     1794610113.8550093,
+     1794613713.8550093
+    ],
+    [
+     1794613713.8550093,
+     1794617313.8550093
+    ],
+    [
+     1794617313.8550093,
+     1794620913.8550093
+    ],
+    [
+     1794620913.8550093,
+     1794624513.8550093
+    ],
+    [
+     1794624513.8550093,
+     1794628113.8550093
+    ],
+    [
+     1794642513.8550093,
+     1794667713.6764991
+    ]
+   ],
+   "abschluss": 1794667713.6764991,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "start-only",
+   "modus": "start-only",
+   "variante": "wie im Lauf",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.10335260584838409,
+    "work_kwh": 0.484,
+    "idle_kwh": 0.0,
+    "transition_kwh": 0.0007,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 0,
+    "max_age_seconds": 7200,
+    "joint_start": false
+   },
+   "freigabe": 1794718209.8855252,
+   "frist": 1794797408.3328133,
+   "start_protokoll": 1794739809.8855252,
+   "start_gegenrechnung": 1794739809.8855252,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794718209.8855252,
+     "action": "wait",
+     "reason": "start_only",
+     "remaining_slots": 15,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 6
+    }
+   ],
+   "segmente": [
+    [
+     1794739809.8855252,
+     1794790214.9513974
+    ]
+   ],
+   "abschluss": 1794790214.9513974,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "modus": "d-vorsichtig",
+   "variante": "wie im Lauf",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.10335260584838409,
+    "work_kwh": 0.484,
+    "idle_kwh": 0.0,
+    "transition_kwh": 0.0007,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 0,
+    "max_age_seconds": 7200,
+    "joint_start": false
+   },
+   "freigabe": 1794790334.2176483,
+   "frist": 1794869532.6806061,
+   "start_protokoll": 1794790334.2176483,
+   "start_gegenrechnung": 1794790334.2176483,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794790334.2176483,
+     "action": "run",
+     "reason": "start_only",
+     "remaining_slots": 15,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": 0
+    },
+    {
+     "at": 1794793934.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 14,
+     "continue_g": 1920.3814789661476,
+     "pause_g": 1940.7669416086221,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794797534.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 13,
+     "continue_g": 1781.410857116637,
+     "pause_g": 1800.1745573002927,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794801134.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 12,
+     "continue_g": 1638.2094789661478,
+     "pause_g": 1653.5444981148441,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794804734.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 11,
+     "continue_g": 1494.6663193107652,
+     "pause_g": 1507.6301477880495,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794808334.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 10,
+     "continue_g": 1347.6725378058718,
+     "pause_g": 1359.5873036190942,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794811934.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 9,
+     "continue_g": 1199.2554285583183,
+     "pause_g": 1214.846653373334,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794815534.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 8,
+     "continue_g": 1058.6905882137012,
+     "pause_g": 1082.5441034948853,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794819134.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 7,
+     "continue_g": 925.4940167720198,
+     "pause_g": 952.9345667099153,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794822734.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 6,
+     "continue_g": 798.2476638254452,
+     "pause_g": 826.1253232971717,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794826334.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 5,
+     "continue_g": 672.3450419759345,
+     "pause_g": 701.5475388862209,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794829934.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 4,
+     "continue_g": 548.6745545778919,
+     "pause_g": 577.2857297412892,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794833534.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 3,
+     "continue_g": 424.9584201264238,
+     "pause_g": 446.2283237886926,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794837134.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 2,
+     "continue_g": 293.70312601957323,
+     "pause_g": 302.3137204558759,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794840734.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 1,
+     "continue_g": 148.02440335440394,
+     "pause_g": 149.22346303137377,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    }
+   ],
+   "segmente": [
+    [
+     1794790334.2176483,
+     1794793934.2176483
+    ],
+    [
+     1794793934.2176483,
+     1794797534.2176483
+    ],
+    [
+     1794797534.2176483,
+     1794801134.2176483
+    ],
+    [
+     1794801134.2176483,
+     1794804734.2176483
+    ],
+    [
+     1794804734.2176483,
+     1794808334.2176483
+    ],
+    [
+     1794808334.2176483,
+     1794811934.2176483
+    ],
+    [
+     1794811934.2176483,
+     1794815534.2176483
+    ],
+    [
+     1794815534.2176483,
+     1794819134.2176483
+    ],
+    [
+     1794819134.2176483,
+     1794822734.2176483
+    ],
+    [
+     1794822734.2176483,
+     1794826334.2176483
+    ],
+    [
+     1794826334.2176483,
+     1794829934.2176483
+    ],
+    [
+     1794829934.2176483,
+     1794833534.2176483
+    ],
+    [
+     1794833534.2176483,
+     1794837134.2176483
+    ],
+    [
+     1794837134.2176483,
+     1794840734.2176483
+    ],
+    [
+     1794840734.2176483,
+     1794840739.5919838
+    ]
+   ],
+   "abschluss": 1794840739.5919838,
+   "frist_gehalten": true
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "modus": "d-vorsichtig",
+   "variante": "joint_start",
+   "policy": {
+    "slot_seconds": 3600,
+    "step_seconds": 0.10335260584838409,
+    "work_kwh": 0.484,
+    "idle_kwh": 0.0,
+    "transition_kwh": 0.0007,
+    "transition_seconds": 300,
+    "uncertainty_g_per_kwh": 0,
+    "max_age_seconds": 7200,
+    "joint_start": true
+   },
+   "freigabe": 1794790334.2176483,
+   "frist": 1794869532.6806061,
+   "start_protokoll": 1794790334.2176483,
+   "start_gegenrechnung": 1794790334.2176483,
+   "pause_protokoll": null,
+   "pause_gegenrechnung": null,
+   "entscheidungen": [
+    {
+     "at": 1794790334.2176483,
+     "action": "run",
+     "reason": "start_with_pause_plan",
+     "remaining_slots": 15,
+     "continue_g": null,
+     "pause_g": null,
+     "start_only_g": 2064.5508571166374,
+     "joint_g": 2064.550857116637,
+     "offset": 0
+    },
+    {
+     "at": 1794793934.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 14,
+     "continue_g": 1920.3814789661476,
+     "pause_g": 1940.7669416086221,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794797534.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 13,
+     "continue_g": 1781.410857116637,
+     "pause_g": 1800.1745573002927,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794801134.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 12,
+     "continue_g": 1638.2094789661478,
+     "pause_g": 1653.5444981148441,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794804734.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 11,
+     "continue_g": 1494.6663193107652,
+     "pause_g": 1507.6301477880495,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794808334.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 10,
+     "continue_g": 1347.6725378058718,
+     "pause_g": 1359.5873036190942,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794811934.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 9,
+     "continue_g": 1199.2554285583183,
+     "pause_g": 1214.846653373334,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794815534.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 8,
+     "continue_g": 1058.6905882137012,
+     "pause_g": 1082.5441034948853,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794819134.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 7,
+     "continue_g": 925.4940167720198,
+     "pause_g": 952.9345667099153,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794822734.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 6,
+     "continue_g": 798.2476638254452,
+     "pause_g": 826.1253232971717,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794826334.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 5,
+     "continue_g": 672.3450419759345,
+     "pause_g": 701.5475388862209,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794829934.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 4,
+     "continue_g": 548.6745545778919,
+     "pause_g": 577.2857297412892,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794833534.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 3,
+     "continue_g": 424.9584201264238,
+     "pause_g": 446.2283237886926,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794837134.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 2,
+     "continue_g": 293.70312601957323,
+     "pause_g": 302.3137204558759,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    },
+    {
+     "at": 1794840734.2176483,
+     "action": "run",
+     "reason": "nominal_continue",
+     "remaining_slots": 1,
+     "continue_g": 148.02440335440394,
+     "pause_g": 149.22346303137377,
+     "start_only_g": null,
+     "joint_g": null,
+     "offset": null
+    }
+   ],
+   "segmente": [
+    [
+     1794790334.2176483,
+     1794793934.2176483
+    ],
+    [
+     1794793934.2176483,
+     1794797534.2176483
+    ],
+    [
+     1794797534.2176483,
+     1794801134.2176483
+    ],
+    [
+     1794801134.2176483,
+     1794804734.2176483
+    ],
+    [
+     1794804734.2176483,
+     1794808334.2176483
+    ],
+    [
+     1794808334.2176483,
+     1794811934.2176483
+    ],
+    [
+     1794811934.2176483,
+     1794815534.2176483
+    ],
+    [
+     1794815534.2176483,
+     1794819134.2176483
+    ],
+    [
+     1794819134.2176483,
+     1794822734.2176483
+    ],
+    [
+     1794822734.2176483,
+     1794826334.2176483
+    ],
+    [
+     1794826334.2176483,
+     1794829934.2176483
+    ],
+    [
+     1794829934.2176483,
+     1794833534.2176483
+    ],
+    [
+     1794833534.2176483,
+     1794837134.2176483
+    ],
+    [
+     1794837134.2176483,
+     1794840734.2176483
+    ],
+    [
+     1794840734.2176483,
+     1794840739.5919838
+    ]
+   ],
+   "abschluss": 1794840739.5919838,
+   "frist_gehalten": true
+  }
+ ]
+}

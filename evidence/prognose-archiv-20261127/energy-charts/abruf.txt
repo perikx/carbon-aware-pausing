@@ -1,0 +1,42 @@
+Datei: public_power_2026-10-21.json
+Abrufzeit (UTC): 2026-11-27T16:34:59Z
+URL: https://api.energy-charts.info/public_power?country=de&start=2026-10-21T00:00Z&end=2026-10-27T23:45Z
+HTTP-Status: 200
+Größe (Bytes): 100561
+SHA-256: 54fc584914bf97d1e124a81a71d70b9d524580e8ed3be4d61af371cab4e81f89
+
+Datei: public_power_2026-10-28.json
+Abrufzeit (UTC): 2026-11-27T16:35:02Z
+URL: https://api.energy-charts.info/public_power?country=de&start=2026-10-28T00:00Z&end=2026-11-03T23:45Z
+HTTP-Status: 200
+Größe (Bytes): 100082
+SHA-256: 9402d770378fd391efd2cf594105ba4676d6b59ecf19e52ac16ef99ca48b364a
+
+Datei: public_power_2026-11-04.json
+Abrufzeit (UTC): 2026-11-27T16:35:06Z
+URL: https://api.energy-charts.info/public_power?country=de&start=2026-11-04T00:00Z&end=2026-11-10T23:45Z
+HTTP-Status: 200
+Größe (Bytes): 101188
+SHA-256: 0ea01aeb63365b36333196629a1b95ceafa75d7b20267a789c6a99436009fbec
+
+Datei: public_power_2026-11-11.json
+Abrufzeit (UTC): 2026-11-27T16:35:10Z
+URL: https://api.energy-charts.info/public_power?country=de&start=2026-11-11T00:00Z&end=2026-11-17T23:45Z
+HTTP-Status: 200
+Größe (Bytes): 100621
+SHA-256: c16c1bc4f8ece6cd1532451f7584df751c1bc791f11f98e83f9896802b9307e3
+
+Datei: public_power_2026-11-18.json
+Abrufzeit (UTC): 2026-11-27T16:35:13Z
+URL: https://api.energy-charts.info/public_power?country=de&start=2026-11-18T00:00Z&end=2026-11-24T23:45Z
+HTTP-Status: 200
+Größe (Bytes): 100516
+SHA-256: 70ea8e85588762e31f3a14cb778d526ef0cd2db5260eeb6e6d7a5a4030ffe7be
+
+Datei: public_power_2026-11-25.json
+Abrufzeit (UTC): 2026-11-27T16:35:16Z
+URL: https://api.energy-charts.info/public_power?country=de&start=2026-11-25T00:00Z&end=2026-11-27T23:45Z
+HTTP-Status: 200
+Größe (Bytes): 38669
+SHA-256: e30a94973993fc07ce251c039e47f9e4ad90c51676a8359c71d24bdd3d836579
+

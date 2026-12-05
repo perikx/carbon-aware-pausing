@@ -1,0 +1,30 @@
+test_corrently_region_names_the_postcode (test_archiv.ArchiveTest.test_corrently_region_names_the_postcode) ... ok
+test_energy_charts_calls_are_spaced (test_archiv.ArchiveTest.test_energy_charts_calls_are_spaced) ... ok
+test_errors_are_recorded_and_do_not_stop_the_run (test_archiv.ArchiveTest.test_errors_are_recorded_and_do_not_stop_the_run) ... ok
+test_missing_key_skips_only_that_source (test_archiv.ArchiveTest.test_missing_key_skips_only_that_source) ... ok
+test_raw_body_is_stored_unchanged_with_provenance (test_archiv.ArchiveTest.test_raw_body_is_stored_unchanged_with_provenance) ... ok
+test_requests_match_the_documented_parameters (test_archiv.ArchiveTest.test_requests_match_the_documented_parameters) ... ok
+test_secrets_never_reach_the_archive (test_archiv.ArchiveTest.test_secrets_never_reach_the_archive) ... ok
+test_exit_code_reflects_success (test_archiv.CommandLineTest.test_exit_code_reflects_success) ... ok
+test_file_overrides_environment_and_ignores_comments (test_archiv.ConfigTest.test_file_overrides_environment_and_ignores_comments) ... ok
+test_redact_keeps_other_parameters (test_archiv.ConfigTest.test_redact_keeps_other_parameters) ... ok
+test_counts_recent_successes_and_last_error (test_archiv.SummaryTest.test_counts_recent_successes_and_last_error) ... ok
+test_empty_archive (test_archiv.SummaryTest.test_empty_archive) ... ok
+test_broken_manifest_line_and_invalid_newest_snapshot_fall_back (test_carbon.CarbonTests.test_broken_manifest_line_and_invalid_newest_snapshot_fall_back) ... ok
+test_checksum_gaps_staleness_and_missing_coverage_are_rejected (test_carbon.CarbonTests.test_checksum_gaps_staleness_and_missing_coverage_are_rejected) ... ok
+test_forecast_starting_at_the_next_hour_holds_its_first_value (test_carbon.CarbonTests.test_forecast_starting_at_the_next_hour_holds_its_first_value) ... ok
+test_fresh_snapshot_from_previous_month_is_available (test_carbon.CarbonTests.test_fresh_snapshot_from_previous_month_is_available) ... ok
+test_future_snapshot_cannot_replace_available_forecast (test_carbon.CarbonTests.test_future_snapshot_cannot_replace_available_forecast) ... ok
+test_hour_crossings_are_integrated_and_provenance_retained (test_carbon.CarbonTests.test_hour_crossings_are_integrated_and_provenance_retained) ... ok
+test_invalid_calibration_is_rejected (test_carbon.CarbonTests.test_invalid_calibration_is_rejected) ... ok
+test_invalid_forecasts_continue_without_a_pause (test_carbon.CarbonTests.test_invalid_forecasts_continue_without_a_pause) ... ok
+test_minimum_pause_costs_match_brute_force (test_carbon.CarbonTests.test_minimum_pause_costs_match_brute_force) ... ok
+test_pause_gate_overhead_idle_deadline_and_ties (test_carbon.CarbonTests.test_pause_gate_overhead_idle_deadline_and_ties) ... ok
+test_pause_never_resumes_inside_the_transition_reserve (test_carbon.CarbonTests.test_pause_never_resumes_inside_the_transition_reserve) ... ok
+test_start_is_contiguous_start_only_and_fixes_earliest_tie (test_carbon.CarbonTests.test_start_is_contiguous_start_only_and_fixes_earliest_tie) ... ok
+test_transition_time_is_reserved_before_planning (test_carbon.CarbonTests.test_transition_time_is_reserved_before_planning) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.080s
+
+OK

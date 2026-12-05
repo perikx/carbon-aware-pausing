@@ -1,0 +1,49 @@
+{
+  "scope": "new additive M1 pilot; R2 source NOT imported",
+  "tested_at_utc": "2026-09-29",
+  "base_commit": "9d0bb73444c94ae6027719ab05b7403e2eddd1fe",
+  "source_code_sha256": "26d9234711b232b7eff8a0af888bea64c6dcc9980e5d9242455e12e2d70af41b",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "cuda_available": false
+  },
+  "unit_tests": {
+    "methods": 37,
+    "result": "PASS",
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "log": "local-unit.log"
+  },
+  "process_proof": {
+    "result": "PASS",
+    "reference_processes": 1,
+    "pause_resume_processes": 8,
+    "boundaries": [
+      1,
+      8,
+      13,
+      31
+    ],
+    "exact_tensors_per_case": 35,
+    "updates_per_case": 32,
+    "logical_positions_per_case": 192,
+    "details": "process-result.json"
+  },
+  "not_executed_locally": [
+    "Kubernetes",
+    "container build",
+    "GPU",
+    "physical energy measurement",
+    "original 13 analytical tests",
+    "earlier R2 tests"
+  ],
+  "telemetry_no_sensor": {
+    "carbon_result": null,
+    "devices": [],
+    "errors": 3,
+    "samples": 3,
+    "whole_node_energy": null
+  }
+}

@@ -1,0 +1,24 @@
+name: Workload und Messskripte
+on:
+  pull_request:
+    paths: ['workload/**', 'tests_workload/**', 'uebung/**', 'tests_messung/**', 'm1/carbon.py', 'm1/storage.py', 'tests_prognose/**', '.github/workflows/workload.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Install pinned CPU runtime
+        run: python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Shell syntax
+        run: for f in uebung/*.sh; do bash -n "$f"; done
+      - name: Measurement scripts
+        run: python -m unittest discover -s tests_messung -v
+      - name: Training job and training step of uni_alles.sh
+        run: python -m unittest discover -s tests_workload -v

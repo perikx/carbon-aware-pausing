@@ -1,0 +1,41 @@
+{
+  "backend": "real_local_processes_NOT_Kubernetes",
+  "code_sha256": "26d9234711b232b7eff8a0af888bea64c6dcc9980e5d9242455e12e2d70af41b",
+  "cuda_available": false,
+  "python": "3.13.5",
+  "results": [
+    {
+      "attempts": [
+        {"epoch": 1, "start_step": 0, "uid": "c60cc60197a84e2fb7d94fdc211ebe23"},
+        {"epoch": 2, "start_step": 1, "uid": "4e482cf7636a424797e5f684cc1c66b7"}
+      ],
+      "logical_positions": 192, "pause_at": 1, "state_exact": true,
+      "tensor_count": 35, "updates": 32, "updates_exact": true
+    },
+    {
+      "attempts": [
+        {"epoch": 1, "start_step": 0, "uid": "d9252ef25ed440019a7d81e958391dc3"},
+        {"epoch": 2, "start_step": 8, "uid": "169280b84e8d49b09e69dff459f7c45e"}
+      ],
+      "logical_positions": 192, "pause_at": 8, "state_exact": true,
+      "tensor_count": 35, "updates": 32, "updates_exact": true
+    },
+    {
+      "attempts": [
+        {"epoch": 1, "start_step": 0, "uid": "de7f3208158d4b1592c19859e8079957"},
+        {"epoch": 2, "start_step": 13, "uid": "312ee1feb992438b9dc53e1649ad0bd8"}
+      ],
+      "logical_positions": 192, "pause_at": 13, "state_exact": true,
+      "tensor_count": 35, "updates": 32, "updates_exact": true
+    },
+    {
+      "attempts": [
+        {"epoch": 1, "start_step": 0, "uid": "ed4c70df012b467a95ca43f7f65b0861"},
+        {"epoch": 2, "start_step": 31, "uid": "49b66ce9c3764abc938eba92689dc40d"}
+      ],
+      "logical_positions": 192, "pause_at": 31, "state_exact": true,
+      "tensor_count": 35, "updates": 32, "updates_exact": true
+    }
+  ],
+  "torch": "2.10.0+cpu"
+}

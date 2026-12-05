@@ -1,0 +1,65 @@
+{
+  "description": "Production-mix proxy of the DE carbon intensity (domestic generation only), hourly, UTC",
+  "source": "ENTSO-E Transparency, Actual Generation per Production Type, DE, 15 min, as bundled in elmada 0.1.0 (PyPI)",
+  "elmada_wheel_sha256": "3cd9a29113a85c87b85ef5a52aeface5a1c16eb2e7fd372a50b2619792a4421a",
+  "member_sha256": {
+    "elmada/data/raw/tranberg/specific_emission_factors.csv": "4f5a8057317204e3baf75e1106190bd62a291729055aaa113c6567e7cce35cf4",
+    "elmada/data/safe_cache/2018_DE_gen_entsoe.parquet": "a64a49147967d2cc181f30424fd6bd9df05699a5c866cac1215a8aea48c7f828",
+    "elmada/data/safe_cache/2019_DE_gen_entsoe.parquet": "74a41169db1bb096db484c37891773ca86bde3efb352ad120669891d35f85b0b",
+    "elmada/data/safe_cache/2020_DE_gen_entsoe.parquet": "59e764dfd6932b888fa1d2aa96e63136f38b78cc9dac72d6b742f7c1efbf1c92"
+  },
+  "factors_g_per_kwh": {
+    "ipcc": {
+      "Fossil Brown coal/Lignite": 820.0,
+      "Fossil Hard coal": 820.0,
+      "Fossil Coal-derived gas": 820.0,
+      "Fossil Gas": 490.0,
+      "Fossil Oil": 840.0,
+      "Biomass": 230.0,
+      "Geothermal": 38.0,
+      "Hydro Run-of-river and poundage": 24.0,
+      "Hydro Water Reservoir": 24.0,
+      "Nuclear": 12.0,
+      "Solar": 48.0,
+      "Wind Onshore": 11.0,
+      "Wind Offshore": 12.0
+    },
+    "tranberg": {
+      "Fossil Brown coal/Lignite": 1160.0,
+      "Fossil Hard coal": 1160.0,
+      "Fossil Coal-derived gas": 1160.0,
+      "Fossil Gas": 533.0,
+      "Fossil Oil": 875.0,
+      "Biomass": 50.4,
+      "Geothermal": 0.00664,
+      "Hydro Run-of-river and poundage": 0.0253,
+      "Hydro Water Reservoir": 44.8,
+      "Nuclear": 9.37,
+      "Solar": 0.00448,
+      "Wind Onshore": 0.165,
+      "Wind Offshore": 0.165
+    }
+  },
+  "factor_sources": {
+    "ipcc": "IPCC AR5 WG III Annex III Table A.III.2 life-cycle medians; oil from IPCC SRREN Annex II",
+    "tranberg": "Tranberg et al. 2019, Energy Strategy Reviews 26, 100367, DE column"
+  },
+  "excluded_as_mix_average": [
+    "Hydro Pumped Storage",
+    "Waste",
+    "Other",
+    "Other renewable"
+  ],
+  "gap_filled_quarter_hours": {
+    "2018": {
+      "Fossil Oil": 1344
+    },
+    "2019": {
+      "Wind Onshore": 3
+    }
+  },
+  "hours": 26304,
+  "first_hour_utc": "2017-12-31T23:00:00+00:00",
+  "last_hour_utc": "2020-12-31T22:00:00+00:00",
+  "csv_sha256": "5491595d39fd4e7fbe23cbf1d023ffa4cce9430c35d1431ab09dd16da130d84d"
+}

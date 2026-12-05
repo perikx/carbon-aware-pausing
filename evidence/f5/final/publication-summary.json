@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-01",
+  "code_sha256": "6aea65dc640c7cae8dc1f2529be1941a914769f19ed6ba5667cf111ce6ad0982",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "m1_test_methods_passed": 85,
+  "independent_audit_methods_passed": 9,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "processes_in_successful_proof": 9,
+  "pause_steps": [
+    1,
+    8,
+    13,
+    31
+  ],
+  "each_comparison": {
+    "state_exact": true,
+    "tensor_count": 35,
+    "updates_exact": true,
+    "updates": 32,
+    "logical_positions": 192
+  },
+  "local_container_or_kubernetes_execution": false,
+  "gpu_execution": false,
+  "incomplete_prior_invocation": "Outer 120-second tool timeout during initial combined invocation. Retained separately; no pass claimed. Later diagnostic and full proof passed."
+}

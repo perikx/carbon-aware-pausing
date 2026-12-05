@@ -1,0 +1,360 @@
+{
+  "gpu": "GPU-7ea6e1bd-cc42-13d3-1b07-d7348fb78416",
+  "hinweis": null,
+  "p_leerlauf_w": 8.561273591134576,
+  "konfiguration": {
+    "steps": 1816900,
+    "seed": 1,
+    "batch": 128,
+    "width": 64,
+    "lr": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "precision": "bf16",
+    "data_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd"
+  },
+  "referenz": {
+    "fertig": true,
+    "schritte": 1816900,
+    "epochen": 4658.717948717948,
+    "test_genauigkeit": 0.955,
+    "test_perplexity": null,
+    "test_perplexity_start": null,
+    "schritt_s": 0.007669310626900216,
+    "training_stetig": {
+      "start": 1795112522.0359104,
+      "ende": 1795126456.398719,
+      "dauer_s": 13934.362808704376,
+      "gpu_energie_j": 5765755.307156085,
+      "gpu_leistung_w": 413.7796170740144,
+      "zaehler_leistung_w": 405.4285740258275,
+      "unter_aufloesung": false,
+      "gpu_energie_ueber_leerlauf_j": 5646459.414832637,
+      "rapl": null,
+      "cpu_paket_energie_j": null
+    },
+    "gesamt": {
+      "start": 1795112502.8178244,
+      "ende": 1795126456.6354544,
+      "dauer_s": 13953.817630052567,
+      "gpu_energie_j": 5766836.985215612,
+      "gpu_leistung_w": 413.2802318410325,
+      "zaehler_leistung_w": 404.9538511352705,
+      "unter_aufloesung": false,
+      "gpu_energie_ueber_leerlauf_j": 5647374.534843935,
+      "rapl": null,
+      "cpu_paket_energie_j": null
+    }
+  },
+  "p_training_w": 413.7796170740144,
+  "pausen": [
+    {
+      "pause": 1,
+      "vollstaendig": true,
+      "schritt": 934227,
+      "checkpoint_bytes": 89489103,
+      "phasen": {
+        "checkpoint": {
+          "start": 1795154828.3792274,
+          "ende": 1795154828.4319642,
+          "dauer_s": 0.052736759185791016,
+          "gpu_energie_j": 21.745580756187437,
+          "gpu_leistung_w": 412.3419999999999,
+          "zaehler_leistung_w": 271.32268918686765,
+          "unter_aufloesung": true,
+          "gpu_energie_ueber_leerlauf_j": 21.2940869324881,
+          "rapl": null,
+          "cpu_paket_energie_j": null
+        },
+        "pause": {
+          "start": 1795154828.4848602,
+          "ende": 1795162028.3645906,
+          "dauer_s": 7199.879730463028,
+          "gpu_energie_j": 47524.504321380926,
+          "gpu_leistung_w": 6.600735859559227,
+          "zaehler_leistung_w": 69.54431152403207,
+          "unter_aufloesung": false,
+          "gpu_energie_ueber_leerlauf_j": -14115.635874377323,
+          "rapl": null,
+          "cpu_paket_energie_j": null
+        },
+        "nachlauf": {
+          "start": 1795154828.4848602,
+          "ende": 1795154858.4848602,
+          "dauer_s": 30.0,
+          "gpu_energie_j": 956.4366567633152,
+          "gpu_leistung_w": 31.881221892110506,
+          "zaehler_leistung_w": 118.84701755917868,
+          "unter_aufloesung": false,
+          "gpu_energie_ueber_leerlauf_j": 699.598449029278,
+          "rapl": null,
+          "cpu_paket_energie_j": null
+        },
+        "kubernetes": {
+          "start": 1795162028.3645906,
+          "ende": 1795162029.1396506,
+          "dauer_s": 0.7750599384307861,
+          "gpu_energie_j": 4.611433171560872,
+          "gpu_leistung_w": 5.949776195241549,
+          "zaehler_leistung_w": 21.110987797911736,
+          "unter_aufloesung": false,
+          "gpu_energie_ueber_leerlauf_j": -2.024067010873008,
+          "rapl": null,
+          "cpu_paket_energie_j": null
+        },
+        "laden": {
+          "start": 1795162029.1396506,
+          "ende": 1795162032.9626584,
+          "dauer_s": 3.823007822036743,
+          "gpu_energie_j": 31.35450148673544,
+          "gpu_leistung_w": 8.20152689879432,
+          "zaehler_leistung_w": 23.224376160011904,
+          "unter_aufloesung": false,
+          "gpu_energie_ueber_leerlauf_j": -1.3753144187686424,
+          "rapl": null,
+          "cpu_paket_energie_j": null
+        },
+        "restore": {
+          "start": 1795162032.9626584,
+          "ende": 1795162033.0261903,
+          "dauer_s": 0.06353187561035156,
+          "gpu_energie_j": 0.6818224127720834,
+          "gpu_leistung_w": 10.731973615162572,
+          "zaehler_leistung_w": 76.9034948512414,
+          "unter_aufloesung": true,
+          "gpu_energie_ueber_leerlauf_j": 0.13790864391393376,
+          "rapl": null,
+          "cpu_paket_energie_j": null
+        },
+        "anlauf": {
+          "start": 1795162033.0261903,
+          "ende": 1795162047.6589785,
+          "dauer_s": 14.632788181304932,
+          "gpu_energie_j": 887.3714497166872,
+          "gpu_leistung_w": 60.64267716595571,
+          "zaehler_leistung_w": 75.3152596954409,
+          "unter_aufloesung": false,
+          "gpu_energie_ueber_leerlauf_j": 762.0961466954151,
+          "rapl": null,
+          "cpu_paket_energie_j": null
+        }
+      },
+      "uebergang_dauer_s": 19.347124576568604,
+      "uebergang_ueber_leerlauf_j": 780.1287608421754,
+      "uebergang_mit_nachlauf_ueber_leerlauf_j": 1479.7272098714534
+    }
+  ],
+  "aggregat": {
+    "checkpoint_dauer_s": {
+      "n": 1,
+      "p50": 0.052736759185791016,
+      "min": 0.052736759185791016,
+      "max": 0.052736759185791016
+    },
+    "kubernetes_dauer_s": {
+      "n": 1,
+      "p50": 0.7750599384307861,
+      "min": 0.7750599384307861,
+      "max": 0.7750599384307861
+    },
+    "laden_dauer_s": {
+      "n": 1,
+      "p50": 3.823007822036743,
+      "min": 3.823007822036743,
+      "max": 3.823007822036743
+    },
+    "restore_dauer_s": {
+      "n": 1,
+      "p50": 0.06353187561035156,
+      "min": 0.06353187561035156,
+      "max": 0.06353187561035156
+    },
+    "anlauf_dauer_s": {
+      "n": 1,
+      "p50": 14.632788181304932,
+      "min": 14.632788181304932,
+      "max": 14.632788181304932
+    },
+    "pause_dauer_s": {
+      "n": 1,
+      "p50": 7199.879730463028,
+      "min": 7199.879730463028,
+      "max": 7199.879730463028
+    },
+    "nachlauf_dauer_s": {
+      "n": 1,
+      "p50": 30.0,
+      "min": 30.0,
+      "max": 30.0
+    },
+    "checkpoint_ueber_leerlauf_j": {
+      "n": 1,
+      "p50": 21.2940869324881,
+      "min": 21.2940869324881,
+      "max": 21.2940869324881
+    },
+    "kubernetes_ueber_leerlauf_j": {
+      "n": 1,
+      "p50": -2.024067010873008,
+      "min": -2.024067010873008,
+      "max": -2.024067010873008
+    },
+    "laden_ueber_leerlauf_j": {
+      "n": 1,
+      "p50": -1.3753144187686424,
+      "min": -1.3753144187686424,
+      "max": -1.3753144187686424
+    },
+    "restore_ueber_leerlauf_j": {
+      "n": 1,
+      "p50": 0.13790864391393376,
+      "min": 0.13790864391393376,
+      "max": 0.13790864391393376
+    },
+    "anlauf_ueber_leerlauf_j": {
+      "n": 1,
+      "p50": 762.0961466954151,
+      "min": 762.0961466954151,
+      "max": 762.0961466954151
+    },
+    "pause_ueber_leerlauf_j": {
+      "n": 1,
+      "p50": -14115.635874377323,
+      "min": -14115.635874377323,
+      "max": -14115.635874377323
+    },
+    "nachlauf_ueber_leerlauf_j": {
+      "n": 1,
+      "p50": 699.598449029278,
+      "min": 699.598449029278,
+      "max": 699.598449029278
+    },
+    "uebergang_dauer_s": {
+      "n": 1,
+      "p50": 19.347124576568604,
+      "min": 19.347124576568604,
+      "max": 19.347124576568604
+    },
+    "uebergang_mit_nachlauf_ueber_leerlauf_j": {
+      "n": 1,
+      "p50": 1479.7272098714534,
+      "min": 1479.7272098714534,
+      "max": 1479.7272098714534
+    }
+  },
+  "gegenpruefung": {
+    "pausiert_aktiv_j": 5810967.508111915,
+    "referenz_j": 5766836.985215612,
+    "mehr_je_pause_j": 44830.12134533214
+  },
+  "vergleich": {
+    "identisch": true,
+    "loss_verlauf_vollstaendig_und_eindeutig": true,
+    "schritte": [
+      1816900,
+      1816900
+    ],
+    "tensoren_verschieden": [],
+    "anzahl_tensoren_verschieden": 0,
+    "loss_schritte": 1816900,
+    "loss_verschieden": [],
+    "anzahl_loss_verschieden": 0,
+    "doppelt_gelaufene_schritte": 0,
+    "inhalt_sha256": {
+      "referenz": "6e0fed0bb5e8c622c54381b4e4dd002c5f5655c6f06831e3183cfcdf102625ab",
+      "pausiert": "6e0fed0bb5e8c622c54381b4e4dd002c5f5655c6f06831e3183cfcdf102625ab"
+    },
+    "sha256": {
+      "referenz": "2ce7c9190e6c862d77d2d5401bcf843327cf6f3ee076c6a83d936af48b7eb521",
+      "pausiert": "2ce7c9190e6c862d77d2d5401bcf843327cf6f3ee076c6a83d936af48b7eb521"
+    }
+  },
+  "vergleichsarme": {
+    "immediate": {
+      "freigabe": 1795112502.8178244,
+      "deadline": null,
+      "fertig": true,
+      "deadline_eingehalten": null,
+      "bitgleich_zur_referenz": null,
+      "pausen": 0,
+      "forecast_entscheidungen": 0,
+      "forecast_nicht_verfuegbar": 0,
+      "gesamt_ab_freigabe": {
+        "start": 1795112502.8178244,
+        "ende": 1795126456.6354544,
+        "dauer_s": 13953.817630052567,
+        "gpu_energie_j": 5766836.985215612,
+        "gpu_leistung_w": 413.2802318410325,
+        "zaehler_leistung_w": 404.9538511352705,
+        "unter_aufloesung": false,
+        "gpu_energie_ueber_leerlauf_j": 5647374.534843935,
+        "rapl": null,
+        "cpu_paket_energie_j": null
+      }
+    },
+    "start-only": {
+      "freigabe": 1795126460.0819046,
+      "deadline": 1795169660.0819046,
+      "fertig": true,
+      "deadline_eingehalten": true,
+      "bitgleich_zur_referenz": true,
+      "pausen": 0,
+      "forecast_entscheidungen": 1,
+      "forecast_nicht_verfuegbar": 0,
+      "gesamt_ab_freigabe": {
+        "start": 1795126460.0819046,
+        "ende": 1795140416.489347,
+        "dauer_s": 13956.407442331314,
+        "gpu_energie_j": 5771381.140073478,
+        "gpu_leistung_w": 413.5291380622958,
+        "zaehler_leistung_w": 407.632524709739,
+        "unter_aufloesung": false,
+        "gpu_energie_ueber_leerlauf_j": 5651896.517610333,
+        "rapl": null,
+        "cpu_paket_energie_j": null
+      }
+    },
+    "d-vorsichtig": {
+      "freigabe": 1795140426.8056223,
+      "deadline": 1795183626.8056223,
+      "fertig": true,
+      "deadline_eingehalten": true,
+      "bitgleich_zur_referenz": true,
+      "pausen": 1,
+      "forecast_entscheidungen": 3,
+      "forecast_nicht_verfuegbar": 0,
+      "gesamt_ab_freigabe": {
+        "start": 1795140426.8056223,
+        "ende": 1795168795.9604607,
+        "dauer_s": 28369.154838323593,
+        "gpu_energie_j": 5858492.456074354,
+        "gpu_leistung_w": 206.50923474675312,
+        "zaehler_leistung_w": 236.1427714706949,
+        "unter_aufloesung": false,
+        "gpu_energie_ueber_leerlauf_j": 5615616.359954207,
+        "rapl": null,
+        "cpu_paket_energie_j": null
+      }
+    }
+  },
+  "breakeven": [
+    {
+      "pause_h": 1,
+      "leerlauf_zaehlt_nicht_je_rechenstunde": 0.0010143552054986615,
+      "nur_dieser_job_je_rechenstunde": 0.02179498110225665,
+      "nur_dieser_job_r_gleich_t": 0.02179498110225665
+    },
+    {
+      "pause_h": 4,
+      "leerlauf_zaehlt_nicht_je_rechenstunde": 0.0010143552054986615,
+      "nur_dieser_job_je_rechenstunde": 0.08386623766879157,
+      "nur_dieser_job_r_gleich_t": 0.020966559417197893
+    },
+    {
+      "pause_h": 8,
+      "leerlauf_zaehlt_nicht_je_rechenstunde": 0.0010143552054986615,
+      "nur_dieser_job_je_rechenstunde": 0.16662791309083816,
+      "nur_dieser_job_r_gleich_t": 0.02082848913635477
+    }
+  ]
+}

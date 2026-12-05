@@ -1,0 +1,67 @@
+test_dedicated_node_matches_energy_balance (test_messung.BreakEvenTests.test_dedicated_node_matches_energy_balance)
+Genau an der Schwelle sind Einsparung und Mehraufwand gleich groß (c = Intensität des Mehraufwands). ... ok
+test_idle_not_counted_matches_energy_balance (test_messung.BreakEvenTests.test_idle_not_counted_matches_energy_balance) ... ok
+test_idle_not_counted_needs_load_above_idle (test_messung.BreakEvenTests.test_idle_not_counted_needs_load_above_idle) ... ok
+test_r_equals_t_tends_to_idle_over_load (test_messung.BreakEvenTests.test_r_equals_t_tends_to_idle_over_load) ... ok
+test_review_corrected_numbers_full_load (test_messung.BreakEvenTests.test_review_corrected_numbers_full_load) ... ok
+test_review_corrected_numbers_low_load (test_messung.BreakEvenTests.test_review_corrected_numbers_low_load) ... ok
+test_threshold_scales_with_t_over_r (test_messung.BreakEvenTests.test_threshold_scales_with_t_over_r) ... ok
+test_uses_whole_draw_not_increment (test_messung.BreakEvenTests.test_uses_whole_draw_not_increment)
+Regression A1: der Nenner ist P_Last · R, nicht (P_Last − P_Leerlauf) · R. ... ok
+test_disturbed_idle_window_is_not_used (test_messung.GestoerterLeerlaufTests.test_disturbed_idle_window_is_not_used) ... ok
+test_idle_step_marks_window_when_gpu_process_appears (test_messung.GestoerterLeerlaufTests.test_idle_step_marks_window_when_gpu_process_appears) ... ok
+test_index_uuid_and_default (test_messung.GpuWahlTests.test_index_uuid_and_default) ... ok
+test_samples_follow_selected_gpu (test_messung.GpuWahlTests.test_samples_follow_selected_gpu) ... ok
+test_errored_samples_are_counted (test_messung.LesefehlerTests.test_errored_samples_are_counted) ... ok
+test_tiefenanalyse_reports_them (test_messung.LesefehlerTests.test_tiefenanalyse_reports_them)
+Regression A9: tiefenanalyse.py zählte erst nach dem Aussortieren der leeren GPU-Listen. ... ok
+test_float_rounding_does_not_shift_rank (test_messung.PerzentilTests.test_float_rounding_does_not_shift_rank) ... ok
+test_lastprofil_uses_shared_percentile (test_messung.PerzentilTests.test_lastprofil_uses_shared_percentile) ... ok
+test_nearest_rank_p90_of_ten_is_not_maximum (test_messung.PerzentilTests.test_nearest_rank_p90_of_ten_is_not_maximum) ... ok
+test_stats_uses_same_definition (test_messung.PerzentilTests.test_stats_uses_same_definition) ... ok
+test_unsorted_and_missing_values (test_messung.PerzentilTests.test_unsorted_and_missing_values) ... ok
+test_counter_overflow_inside_window (test_messung.RaplInterpolationTests.test_counter_overflow_inside_window) ... ok
+test_edges_are_interpolated (test_messung.RaplInterpolationTests.test_edges_are_interpolated) ... ok
+test_idle_subtraction_is_zero_for_constant_power (test_messung.RaplInterpolationTests.test_idle_subtraction_is_zero_for_constant_power)
+Regression A8: Energie und Fensterdauer passen zusammen, Abzug P · Dauer ergibt 0. ... ok
+test_window_outside_measurement_or_with_read_error (test_messung.RaplInterpolationTests.test_window_outside_measurement_or_with_read_error) ... ok
+test_sigint_ignored_with_stop_file_and_final_sample_after_stop (test_messung.SamplerStopTests.test_sigint_ignored_with_stop_file_and_final_sample_after_stop) ... ok
+test_different_gpus_across_series_abort (test_messung.SerienGpuTests.test_different_gpus_across_series_abort) ... ok
+test_load_window_not_attributable_with_several_gpus (test_messung.SerienGpuTests.test_load_window_not_attributable_with_several_gpus) ... ok
+test_one_gpu_across_series (test_messung.SerienGpuTests.test_one_gpu_across_series) ... ok
+test_disturbed_idle_window_is_ignored (test_training_auswerten.TrainingAuswertungTests.test_disturbed_idle_window_is_ignored) ... ok
+test_markdown_is_appended (test_training_auswerten.TrainingAuswertungTests.test_markdown_is_appended) ... ok
+test_phases_power_and_breakeven (test_training_auswerten.TrainingAuswertungTests.test_phases_power_and_breakeven) ... ok
+test_three_arms_include_waiting_and_report_missing_or_failed_comparisons (test_training_auswerten.TrainingAuswertungTests.test_three_arms_include_waiting_and_report_missing_or_failed_comparisons) ... ok
+test_without_training_does_nothing (test_training_auswerten.TrainingAuswertungTests.test_without_training_does_nothing) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 9.855s
+
+OK
+
+## Echtes Training (ResNet-18, CIFAR-10)
+
+Konfiguration: 1000 Schritte, Batch 128, Präzision bf16, 1 Pausen. Pausierter Lauf bitgleich zum durchgehenden: **ja**.
+Referenzlauf: 2,6 Epochen, Testgenauigkeit 90,0 %, 290,3 ms je Schritt, GPU im Training 300,0 W (CPU: nicht lesbar), Leerlauf 30,0 W.
+
+| Phase je Pause | Dauer P50 | Dauer Max | GPU über Leerlauf P50 |
+|---|---|---|---|
+| Checkpoint schreiben | 2,00 s | 2,00 s | 140,0 J |
+| Pod angelegt bis Prozessstart | 3,00 s | 3,00 s | 60,0 J |
+| Prozessstart bis Daten auf der GPU | 4,00 s | 4,00 s | 80,0 J |
+| Checkpoint laden | 1,00 s | 1,00 s | 20,0 J |
+| geladen bis erster Schritt fertig | 1,00 s | 1,00 s | 20,0 J |
+| geplante Pause (darin Nachlauf) | 300,00 s | 300,00 s | 500,0 J |
+| **Übergang mit Nachlauf** | **11,00 s** | **11,00 s** | **820,0 J** |
+
+Checkpoint: 90 MB.
+Gegenprüfung (alle Pods des pausierten Laufs minus Referenzlauf, plus Nachlauf, je Pause): 27850 J. Das ist der Unterschied zweier Läufe von je 0,09 MJ: Schwankt die Trainingsleistung zwischen den Läufen um 0,1 %, verschiebt das ihn schon um rund 1 kJ je Pause. Er zeigt nur die Größenordnung.
+
+Break-even mit der gemessenen Trainingsleistung statt synthetischer Volllast:
+
+| Pause T | Leerlauf zählt nicht, R = 1 h | nur dieser Job, R = 1 h | nur dieser Job, R = T |
+|---|---|---|---|
+| 1 h | 0,08 % | 10,1 % | 10,1 % |
+| 4 h | 0,08 % | 40,1 % | 10,0 % |
+| 8 h | 0,08 % | 80,1 % | 10,0 % |

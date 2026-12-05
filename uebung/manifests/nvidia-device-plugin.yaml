@@ -1,0 +1,44 @@
+# NVIDIA Device Plugin v0.20.1 (Stand 07.10.2026), aus
+# deployments/static/nvidia-device-plugin.yml des offiziellen Repos
+# NVIDIA/k8s-device-plugin übernommen. Einzige Änderung: runtimeClassName
+# "nvidia", weil k3s die NVIDIA-Runtime nicht als Standard setzt und das
+# Plugin sonst keine GPU sieht. WSL2 wird seit v0.19.1 unterstützt
+# (meldet dort ein einzelnes Gerät "all" über /dev/dxg).
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: nvidia-device-plugin-daemonset
+  namespace: kube-system
+spec:
+  selector:
+    matchLabels:
+      name: nvidia-device-plugin-ds
+  updateStrategy:
+    type: RollingUpdate
+  template:
+    metadata:
+      labels:
+        name: nvidia-device-plugin-ds
+    spec:
+      runtimeClassName: nvidia
+      tolerations:
+      - key: nvidia.com/gpu
+        operator: Exists
+        effect: NoSchedule
+      priorityClassName: "system-node-critical"
+      containers:
+      - image: nvcr.io/nvidia/k8s-device-plugin:v0.20.1
+        name: nvidia-device-plugin-ctr
+        env: []
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop: ["ALL"]
+        volumeMounts:
+        - name: kubelet-device-plugins-dir
+          mountPath: /var/lib/kubelet/device-plugins
+      volumes:
+      - name: kubelet-device-plugins-dir
+        hostPath:
+          path: /var/lib/kubelet/device-plugins
+          type: Directory
