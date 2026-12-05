@@ -25,6 +25,6 @@ The two archive bundles contain raw Electricity Maps forecasts and are not publi
 | Historical replay without displays | `python analysen/headless.py . OUT/historisch-ohne-bildschirme.csv` | reads `research/data/ci_de_2018_2020_hourly.csv` |
 | Table A.5: N and AR(1) columns | `python analysen/rang.py . OLD_ARCHIVE OLD_GENERATION` and `python analysen/rang_ar1.py . OLD_ARCHIVE OLD_GENERATION` | printed. Needs SciPy |
 
-`analysen/ergebnisse/` contains the outputs of these commands as used in the thesis. `trockenlauf-bis-5.12./` is the dry run on the archive up to 5 December; the dry run up to 27 November is in `evidence/prognose-archiv-20261127/`.
+`analysen/ergebnisse/` contains the outputs of these commands as used in the thesis. `trockenlauf-bis-2026-12-05/` is the dry run on the archive up to 5 December; the dry run up to 27 November is in `evidence/prognose-archiv-20261127/`.
 
 The scripts need NumPy. The bootstrap uses fixed seeds, so a rerun gives the same files.
