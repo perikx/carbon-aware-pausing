@@ -37,7 +37,7 @@ ARME = [("referenz", "train_ref_create", "Immediate (Referenz)"),
 
 def read_jsonl(path: Path) -> list[dict]:
     rows = []
-    with path.open() as f:
+    with path.open(encoding="utf-8") as f:
         for line in f:
             line = line.strip()
             if line:
@@ -229,12 +229,13 @@ def markdown(e: dict) -> str:
 def main() -> None:
     run = Path(sys.argv[1])
     ergebnis = auswerten(run)
-    (run / "wand.json").write_text(json.dumps(ergebnis, indent=1, ensure_ascii=False) + "\n")
+    (run / "wand.json").write_text(json.dumps(ergebnis, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     text = markdown(ergebnis)
-    with (run / "zusammenfassung.md").open("a") as f:
+    with (run / "zusammenfassung.md").open("a", encoding="utf-8") as f:
         f.write(text)
     print(text)
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     main()

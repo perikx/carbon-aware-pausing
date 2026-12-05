@@ -505,7 +505,7 @@ def _em_only_archive(root: Path, target: Path) -> None:
         # a copy, not a link: m1.carbon resolves the path and requires it inside the archive
         shutil.copyfile(root / record["file"], copy)
     for month, lines in by_month.items():
-        (target / "manifest" / f"{month}.jsonl").write_text("\n".join(lines) + "\n")
+        (target / "manifest" / f"{month}.jsonl").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def simulate(policy: carbon.Policy, *, release: float, deadline: float, steps: int, mode: str) -> dict:
@@ -566,7 +566,7 @@ def recorded_runs(archive_root: Path, runs: Path) -> dict:
                 path = run / "training" / arm / "carbon-state.json"
                 if not path.exists():
                     continue
-                state = json.loads(path.read_text())
+                state = json.loads(path.read_text(encoding="utf-8"))
                 contract = state["contract"]
                 if "synthetisch" in json.dumps(state["decisions"][0].get("forecast", {})):
                     continue  # functional test with a prescribed forecast
@@ -619,7 +619,7 @@ def decision_margins(runs: Path) -> list[dict]:
         path = run / "training" / "pausiert" / "carbon-state.json"
         if not path.exists():
             continue
-        state = json.loads(path.read_text())
+        state = json.loads(path.read_text(encoding="utf-8"))
         for decision in state["decisions"]:
             if "continue_g" not in decision:
                 continue
@@ -771,7 +771,7 @@ def dry_run_summary(rows: list[dict]) -> list[dict]:
 
 
 def _write_csv(path: Path, rows: list[dict]) -> None:
-    with path.open("w", newline="") as handle:
+    with path.open("w", newline="", encoding="utf-8") as handle:
         fields = list(dict.fromkeys(key for row in rows for key in row))
         writer = csv.DictWriter(handle, fieldnames=fields)
         writer.writeheader()
@@ -798,7 +798,7 @@ def main() -> None:
     args.aus.mkdir(parents=True, exist_ok=True)
     if args.befehl == "laeufe":
         results = recorded_runs(args.ziel, args.laeufe)
-        (args.aus / "laeufe-nachgespielt.json").write_text(json.dumps(results, indent=1) + "\n")
+        (args.aus / "laeufe-nachgespielt.json").write_text(json.dumps(results, indent=1) + "\n", encoding="utf-8")
         _write_csv(args.aus / "laeufe-entscheidungen-archiv.csv", results["entscheidungen"])
         _write_csv(args.aus / "entscheidungen.csv", decision_margins(args.laeufe))
         return
@@ -809,7 +809,7 @@ def main() -> None:
         _write_csv(args.aus / "trockenlauf-zusammenfassung.csv", dry_run_summary(rows))
         return
     hours = [data.base + dt.timedelta(hours=t) for t in range(len(data.truths["proxy-ipcc"]))]
-    with (args.aus / "realisiert.csv").open("w", newline="") as handle:
+    with (args.aus / "realisiert.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
         writer.writerow(["utc_hour_start", "proxy_ipcc_g_per_kwh", "em_latest_g_per_kwh",
                          "prognose_vorlauf0_g_per_kwh", "prognose_alter_h", "prognose_gehalten"])
@@ -833,7 +833,7 @@ def main() -> None:
         "band_g_per_kwh": BAND_G_PER_KWH, "max_pausen": MAX_PAUSES,
         "seeds": list(SEEDS), "rangkorrelation": ranking,
     }
-    (args.aus / "raster.meta.json").write_text(json.dumps(meta, indent=1) + "\n")
+    (args.aus / "raster.meta.json").write_text(json.dumps(meta, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

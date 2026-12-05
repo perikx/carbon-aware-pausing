@@ -43,7 +43,7 @@ def read_jsonl(path: Path) -> list[dict]:
     if not path.exists():
         return []
     rows = []
-    for line in path.read_text().splitlines():
+    for line in path.read_text(encoding="utf-8").splitlines():
         try:
             rows.append(json.loads(line))
         except json.JSONDecodeError:
@@ -126,8 +126,8 @@ def breakeven_nur_dieser_job(e_uebergang_j, d_uebergang_s, p_leerlauf_w, p_last_
     Ohne Pause: R Stunden mit P_Last zur schmutzigen Zeit, danach ist der Rechner aus.
     Mit Pause: Übergang (E_Ü über Leerlauf plus P_Leerlauf · D_Ü), Pause der Länge T
     im Leerlauf (P_Leerlauf · T), dann R Stunden mit P_Last zur sauberen Zeit.
-    Verschoben wird also die ganze Leistung P_Last · R (Forschungsbericht 8.1, Ganzknoten;
-    8.5, Δc_min = C_overhead / E_shifted):
+    Verschoben wird also die ganze Leistung P_Last · R (ganzer Rechner,
+    Δc_min = C_overhead / E_shifted):
         Δc/c ≥ (E_Ü + P_Leerlauf · (D_Ü + T)) / (P_Last · R).
     Die Schwelle wächst mit T/R; für R ≈ T und kurze Übergänge geht sie gegen
     P_Leerlauf / P_Last. Näherung: Übergang und Leerlauf mit derselben Intensität c."""
@@ -262,7 +262,7 @@ def analyse_case(case: Path, samples: Samples, idle_w: float | None) -> dict | N
     control = case / "control.json"
     if not control.exists():
         return None
-    s = json.loads(control.read_text())
+    s = json.loads(control.read_text(encoding="utf-8"))
     h = s.get("history", [])
     if s.get("phase") != "COMPLETED" or not s.get("attempts"):
         return {"fall": case.name, "status": s.get("phase")}
@@ -329,7 +329,7 @@ def serien_gpu(series_dirs: list[Path]) -> str | None:
     einer GPU mit den Messwerten einer anderen auszuwerten."""
     uuids = {}
     for sd in series_dirs:
-        report = json.loads((sd / "report.json").read_text())
+        report = json.loads((sd / "report.json").read_text(encoding="utf-8"))
         found = report.get("probe", {}).get("profile", {}).get("gpu", {}).get("uuid")
         if found:
             uuids.setdefault(found.lower(), found)
@@ -373,7 +373,7 @@ def main() -> None:
 
     series, cases = [], []
     for sd in series_dirs:
-        report = json.loads((sd / "report.json").read_text())
+        report = json.loads((sd / "report.json").read_text(encoding="utf-8"))
         series.append({"serie": sd.name, "status": report.get("status"),
                        "aufraeumen": report.get("cleanup", {}).get("status"),
                        "faelle_bestanden": sum(c.get("status") == "passed" for c in report.get("cases", [])),
@@ -413,7 +413,7 @@ def main() -> None:
     out["breakeven_eingaben"] = {"e_uebergang_j": e_trans, "d_uebergang_s": d_trans,
                                  "p_leerlauf_w": idle_w, "p_last_w": load_w}
     out["breakeven_relativ"] = breakeven
-    (run / "messung.json").write_text(json.dumps(out, indent=2, ensure_ascii=False))
+    (run / "messung.json").write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
 
     n = len(normal)
     spread = "P95" if n >= MIN_N_FUER_P95 else "Max"
@@ -493,7 +493,7 @@ def main() -> None:
                f"liegt sie bei etwa P_Leerlauf / P_Last = {fmt(100 * p_ratio, 1, '%')}. "
                "Über 100 % heißt: lohnt sich nie. Volllast ist eine obere Schranke, echtes Training zieht "
                "weniger, die Schwellen liegen also eher höher. Näherung: gleiche CO2-Intensität für Übergang "
-               "und Leerlauf. Welche Spalte gilt, ist die Frage der Systemgrenze (Forschungsbericht 8.1, 8.5)."]
+               "und Leerlauf. Welche Spalte gilt, hängt von der Systemgrenze ab."]
     md += ["", "## Grenzen", "",
            "* Nur GPU-Board (und CPU, falls RAPL lesbar). Netzteil, Mainboard, Lüfter und Speicher fehlen; "
            "Übergänge sind CPU- und IO-lastig, ihr Gesamtaufwand ist also unterschätzt.",
@@ -502,9 +502,10 @@ def main() -> None:
            "* Die geplante Pause dauert nur 1 s: Die GPU erreicht dazwischen nie wieder den Leerlauf.",
            "* Die Phase \"neuer Pod bis Checkpoint geladen\" enthält Prüfschritte des Piloten (GPU-Attestierung).",
            "* Phasen kürzer als zwei Abtastintervalle sind als \"unter Auflösung\" markiert."]
-    (run / "zusammenfassung.md").write_text("\n".join(md) + "\n")
+    (run / "zusammenfassung.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     main()

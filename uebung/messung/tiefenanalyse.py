@@ -253,7 +253,7 @@ def breakeven(lauf: Lauf, pausen: list[dict]) -> list[str]:
            "* Leerlauf zählt nicht (Rechner läuft ohnehin oder ist für andere frei): "
            "Δc/c ≥ E_Ü / ((P_Last minus P_Leerlauf) × R).",
            "* Rechner nur für diesen Job an, sonst aus: Δc/c ≥ (E_Ü + P_Leerlauf × (D_Ü + T)) / (P_Last × R). "
-           "Verschoben wird dann die ganze Leistung (Forschungsbericht 8.1, 8.5).", "",
+           "Verschoben wird dann die ganze Leistung.", "",
            "Je verschobener Rechenstunde (R = 1 h):", "",
            "| Systemgrenze | E_Ü | P_Leerlauf | P_Last | Leerlauf zählt nicht | "
            + " | ".join(f"nur für diesen Job, T = {t} h" for t in PAUSEN_H) + " |",
@@ -289,7 +289,7 @@ def bild(lauf: Lauf, case: Path, ziel: Path) -> None:
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     r = A.analyse_case(case, lauf.samples, lauf.idle_w)
-    control = json.loads((case / "control.json").read_text())
+    control = json.loads((case / "control.json").read_text(encoding="utf-8"))
     t0 = A.first(control["history"], "STARTING")
     t1 = A.first(control["history"], "COMPLETED") + 5
     ii = lauf.index(t0 - 3, t1)

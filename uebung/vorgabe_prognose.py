@@ -58,8 +58,8 @@ def schreiben(ziel: Path, *, beginn: float, stunden: int, sauber: float, schmutz
             "retrieved_at": iso(abruf).replace(".000Z", "Z"), "region": "DE", "signal_kind": "co2-forecast",
             "unit": "g/kWh", "file": name, "raw_payload_sha256": hashlib.sha256(roh).hexdigest()}))
     for monat, inhalt in zeilen.items():
-        (ziel / "manifest" / (monat + ".jsonl")).write_text("\n".join(inhalt) + "\n")
-    (ziel / "LIESMICH.txt").write_text(vermerk + ".\nErzeugt mit uebung/vorgabe_prognose.py.\n")
+        (ziel / "manifest" / (monat + ".jsonl")).write_text("\n".join(inhalt) + "\n", encoding="utf-8")
+    (ziel / "LIESMICH.txt").write_text(vermerk + ".\nErzeugt mit uebung/vorgabe_prognose.py.\n", encoding="utf-8")
     return sum(len(v) for v in zeilen.values())
 
 

@@ -186,7 +186,7 @@ def main() -> None:
     args.out.parent.mkdir(parents=True, exist_ok=True)
     result.to_csv(args.out, date_format="%Y-%m-%dT%H:%MZ")
     meta["csv_sha256"] = _sha256(args.out.read_bytes())
-    args.out.with_suffix(".meta.json").write_text(json.dumps(meta, indent=2) + "\n")
+    args.out.with_suffix(".meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
     for column in ("ci_ipcc_g_per_kwh", "ci_tranberg_g_per_kwh"):
         series = result[column]
         print(f"{column}: mean {series.mean():.1f}, min {series.min():.1f}, max {series.max():.1f}")

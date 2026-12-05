@@ -509,7 +509,7 @@ MAX_LEAD = 64
 
 
 def load_trace(path: Path) -> tuple[np.ndarray, dict[str, np.ndarray]]:
-    with path.open() as handle:
+    with path.open(encoding="utf-8") as handle:
         reader = csv.DictReader(handle)
         rows = list(reader)
     hours = np.array([np.datetime64(row["utc_hour_start"].rstrip("Z")) for row in rows])
@@ -688,7 +688,7 @@ def main() -> None:
                       f"C {row['einsparung_C_pct']:.2f} % D {row['einsparung_D_pct']:.2f} % "
                       f"D-vorsichtig {row['einsparung_D-vorsichtig_pct']:.2f} % ({row['sekunden']} s)", flush=True)
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with args.out.open("w", newline="") as handle:
+    with args.out.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
         writer.writeheader()
         for row in rows:
@@ -701,7 +701,7 @@ def main() -> None:
         "energy_models": {name: asdict(model) for name, model in ENERGY_MODELS.items()},
         "fixed_window_slots": FIXED_WINDOW_SLOTS,
     }
-    args.out.with_suffix(".meta.json").write_text(json.dumps(meta, indent=2) + "\n")
+    args.out.with_suffix(".meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
