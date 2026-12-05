@@ -1,0 +1,195 @@
+{
+ "laeufe": [
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "start-only",
+   "variante": "wie im Lauf",
+   "2.27": {
+    "warten_h": 0.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_only"
+   },
+   "2.52": {
+    "warten_h": 0.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_only"
+   },
+   "2.58": {
+    "warten_h": 0.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_only"
+   }
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "variante": "wie im Lauf",
+   "2.27": {
+    "warten_h": 3.0,
+    "pause": true,
+    "frist": true,
+    "grund": "start_only"
+   },
+   "2.52": {
+    "warten_h": 3.0,
+    "pause": true,
+    "frist": true,
+    "grund": "start_only"
+   },
+   "2.58": {
+    "warten_h": 3.0,
+    "pause": true,
+    "frist": true,
+    "grund": "start_only"
+   }
+  },
+  {
+   "lauf": "ba-uni-lauf-20261112-171342",
+   "arm": "pausiert",
+   "variante": "joint_start",
+   "2.27": {
+    "warten_h": 0.0,
+    "pause": true,
+    "frist": true,
+    "grund": "start_with_pause_plan"
+   },
+   "2.52": {
+    "warten_h": 0.0,
+    "pause": true,
+    "frist": true,
+    "grund": "start_with_pause_plan"
+   },
+   "2.58": {
+    "warten_h": 0.0,
+    "pause": true,
+    "frist": true,
+    "grund": "start_with_pause_plan"
+   }
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "start-only",
+   "variante": "wie im Lauf",
+   "2.27": {
+    "warten_h": 6.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_only"
+   },
+   "2.52": {
+    "warten_h": 6.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_only"
+   },
+   "2.58": {
+    "warten_h": 6.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_only"
+   }
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "variante": "wie im Lauf",
+   "2.27": {
+    "warten_h": 0.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_only"
+   },
+   "2.52": {
+    "warten_h": 0.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_only"
+   },
+   "2.58": {
+    "warten_h": 0.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_only"
+   }
+  },
+  {
+   "lauf": "ba-uni-lauf-20261114-153328",
+   "arm": "pausiert",
+   "variante": "joint_start",
+   "2.27": {
+    "warten_h": 0.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_with_pause_plan"
+   },
+   "2.52": {
+    "warten_h": 0.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_with_pause_plan"
+   },
+   "2.58": {
+    "warten_h": 0.0,
+    "pause": false,
+    "frist": true,
+    "grund": "start_with_pause_plan"
+   }
+  }
+ ],
+ "trockenlauf": {
+  "2.27": {
+   "start-only": {
+    "freigaben": 845,
+    "anders_als_2.52": 0,
+    "mit_pause": 0
+   },
+   "d-vorsichtig": {
+    "freigaben": 845,
+    "anders_als_2.52": 1,
+    "mit_pause": 312
+   },
+   "joint-start": {
+    "freigaben": 845,
+    "anders_als_2.52": 1,
+    "mit_pause": 603
+   }
+  },
+  "2.52": {
+   "start-only": {
+    "freigaben": 845,
+    "anders_als_2.52": 0,
+    "mit_pause": 0
+   },
+   "d-vorsichtig": {
+    "freigaben": 845,
+    "anders_als_2.52": 0,
+    "mit_pause": 312
+   },
+   "joint-start": {
+    "freigaben": 845,
+    "anders_als_2.52": 0,
+    "mit_pause": 603
+   }
+  },
+  "2.58": {
+   "start-only": {
+    "freigaben": 845,
+    "anders_als_2.52": 0,
+    "mit_pause": 0
+   },
+   "d-vorsichtig": {
+    "freigaben": 845,
+    "anders_als_2.52": 0,
+    "mit_pause": 312
+   },
+   "joint-start": {
+    "freigaben": 845,
+    "anders_als_2.52": 0,
+    "mit_pause": 603
+   }
+  }
+ }
+}

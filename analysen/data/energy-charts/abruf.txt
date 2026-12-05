@@ -1,0 +1,13 @@
+Datei: public_power_2026-11-25.json
+Abrufzeit (UTC): 2026-12-05T10:02:57Z
+URL: https://api.energy-charts.info/public_power?country=de&start=2026-11-25T00:00Z&end=2026-12-01T23:45Z
+HTTP-Status: 200
+Größe (Bytes): 101372
+SHA-256: 915dcafed479c96ca34c3d2384c31dcfa1f8355454485d316b7f6fccbe79524d
+
+Datei: public_power_2026-12-02.json
+Abrufzeit (UTC): 2026-12-05T10:05:14Z
+URL: https://api.energy-charts.info/public_power?country=de&start=2026-12-02T00:00Z&end=2026-12-05T06:45Z
+HTTP-Status: 200
+Größe (Bytes): 47920
+SHA-256: 8fd8ab6fc996f6b79930c9b2526bbc61163c02a604f00d3b395b6e26d1bec7e6

@@ -1,0 +1,37 @@
+modell,L,slack,jobs,C_pct,D_pct,D_minus_C_pp
+knoten-gpu (Bildschirme an),4,0.25,8734,0.968,1.031,0.063
+knoten-gpu (Bildschirme an),4,0.5,8734,1.923,2.012,0.088
+knoten-gpu (Bildschirme an),4,1.0,8734,3.566,3.646,0.08
+knoten-gpu (Bildschirme an),12,0.25,8734,1.881,2.589,0.708
+knoten-gpu (Bildschirme an),12,0.5,8734,3.605,4.637,1.032
+knoten-gpu (Bildschirme an),12,1.0,8734,6.363,7.717,1.354
+knoten-gpu (Bildschirme an),24,0.25,8734,1.808,3.591,1.783
+knoten-gpu (Bildschirme an),24,0.5,8734,3.503,6.229,2.726
+knoten-gpu (Bildschirme an),24,1.0,8734,6.417,9.983,3.566
+knoten-gpu ohne Bildschirme,4,0.25,8734,1.314,1.423,0.109
+knoten-gpu ohne Bildschirme,4,0.5,8734,2.611,2.776,0.165
+knoten-gpu ohne Bildschirme,4,1.0,8734,4.905,5.122,0.217
+knoten-gpu ohne Bildschirme,12,0.25,8734,2.263,3.181,0.919
+knoten-gpu ohne Bildschirme,12,0.5,8734,4.369,5.741,1.372
+knoten-gpu ohne Bildschirme,12,1.0,8734,7.851,9.748,1.897
+knoten-gpu ohne Bildschirme,24,0.25,8734,2.181,4.272,2.091
+knoten-gpu ohne Bildschirme,24,0.5,8734,4.246,7.501,3.256
+knoten-gpu ohne Bildschirme,24,1.0,8734,7.885,12.326,4.441
+zurechenbar (alt),4,0.25,8734,1.547,1.705,0.158
+zurechenbar (alt),4,0.5,8734,3.071,3.331,0.26
+zurechenbar (alt),4,1.0,8734,5.823,6.211,0.388
+zurechenbar (alt),12,0.25,8734,2.497,3.567,1.07
+zurechenbar (alt),12,0.5,8734,4.84,6.472,1.633
+zurechenbar (alt),12,1.0,8734,8.781,11.11,2.33
+zurechenbar (alt),24,0.25,8734,2.415,4.701,2.287
+zurechenbar (alt),24,0.5,8734,4.712,8.31,3.598
+zurechenbar (alt),24,1.0,8734,8.812,13.843,5.031
+job inkrementell ohne Bildschirme,4,0.25,8734,1.547,1.703,0.156
+job inkrementell ohne Bildschirme,4,0.5,8734,3.071,3.33,0.258
+job inkrementell ohne Bildschirme,4,1.0,8734,5.823,6.209,0.386
+job inkrementell ohne Bildschirme,12,0.25,8734,2.497,3.566,1.068
+job inkrementell ohne Bildschirme,12,0.5,8734,4.84,6.47,1.631
+job inkrementell ohne Bildschirme,12,1.0,8734,8.781,11.109,2.328
+job inkrementell ohne Bildschirme,24,0.25,8734,2.415,4.7,2.286
+job inkrementell ohne Bildschirme,24,0.5,8734,4.712,8.309,3.596
+job inkrementell ohne Bildschirme,24,1.0,8734,8.812,13.841,5.03
