@@ -2,7 +2,7 @@
 
 Code, tests and measurement data for the bachelor thesis on carbon-aware pausing of GPU training jobs in Kubernetes (University of Stuttgart, IAAS).
 
-A training job runs under an absolute deadline. A controller pauses the job only after the application confirms a durable checkpoint, and resumes it in hours with a lower forecast carbon intensity. The repository contains the controller, the training jobs, the energy measurement, the trace replay, the forecast archive evaluation, and the raw data of all GPU runs.
+A training job runs under an absolute deadline. A controller pauses the job only after the application confirms a durable checkpoint, and resumes it in hours with a lower forecast carbon intensity. The repository contains the controller, the training jobs, the energy measurement, the trace replay, the forecast archive evaluation, and the October and November GPU evidence listed below.
 
 ## Layout
 
@@ -22,7 +22,7 @@ A training job runs under an absolute deadline. A controller pauses the job only
 
 ## Measurement data
 
-All GPU runs used one machine: NVIDIA GeForce RTX 5090 (driver 615.71.09), Intel Core Ultra 9 285K, Ubuntu 26.04, single-node k3s. The GPU board was sampled through NVML every 0.2 s. From 10 November 2026, a Plugwise plug (1 s interval) also measured the whole machine at the wall socket.
+The October and November GPU runs archived here used one machine: NVIDIA GeForce RTX 5090 (driver 615.71.09), Intel Core Ultra 9 285K, Ubuntu 26.04, single-node k3s. The GPU board was sampled through NVML every 0.2 s. From 10 November 2026, a Plugwise plug (1 s interval) also measured the whole machine at the wall socket.
 
 | Folder | Run | Content |
 |---|---|---|
@@ -64,18 +64,20 @@ The scripts write `messung.json`, `training.json`, `wand.json` and `zusammenfass
 
 | Run | 30 s tail | Whole pause | Thesis |
 |---|---|---|---|
-| 16 October 2026, ResNet-18, 600 s pauses | 1,286.9 J | 1,222.2 J (1,114.3 to 1,327.7 J) | Table 7.3: 1,222 J; Section 7.2.1: 1.29 kJ |
+| 16 October 2026, ResNet-18, 600 s pauses | 1,286.9 J | 1,222.2 J (1,114.3 to 1,327.7 J) | Table 7.4: 1,222 J; Section 7.2.1: 1.29 kJ |
 | 12 November 2026, GPT-2, 600 s pauses | 1,630.9 J | 1,601.9 J (1,327.4 to 1,610.8 J) | Table A.1: 1,602 J; Section 7.2.1: 1.63 kJ |
 | 19 November 2026, functional test, 2 h pause | 1,479.7 J | not used | Section 7.2.1: 1.48 kJ |
 
 ## Thesis tables and figures
 
+The separate live-forecast test on an RTX 3080 supplies Table 7.1. See Appendix B.2 and the reproduction supplement. Its archive is not included here.
+
 | Thesis item | Source |
 |---|---|
-| Tables 7.1 to 7.4, A.1, A.2 and A.8 | `auswerten.py` and `training_auswerten.py` on the run archives, see above |
-| Tables 7.5 and 7.10 | Run summaries (`messung.json`, `training.json`, `wand.json`) of the runs from 10 November 2026, from `auswerten.py`, `training_auswerten.py` and `wand_auswerten.py`. Section 6.5 of the thesis defines the weighting with the carbon intensity |
-| Tables 7.6, 7.7 and A.3 | `replay/ergebnisse/replay.csv`, written by `python -m replay.trace_replay --out OUT`. `python -m replay.tabellen OUT` prints the tables |
-| Tables 7.8, 7.9, 7.11, A.4 to A.7, A.9, A.10 and Figures 7.4 and 7.5 | Forecast archive: `evidence/prognose-archiv-20261127/` and `analysen/`. `analysen/README.md` gives the command for each result |
+| Tables 7.2 to 7.5, A.1, A.2 and A.8 | `auswerten.py` and `training_auswerten.py` on the run archives, see above |
+| Tables 7.6 and 7.11 | Run summaries (`messung.json`, `training.json`, `wand.json`) of the runs from 10 November 2026, from `auswerten.py`, `training_auswerten.py` and `wand_auswerten.py`. Section 6.5 of the thesis defines the weighting with the carbon intensity |
+| Tables 7.7, 7.8 and A.3 | `replay/ergebnisse/replay.csv`, written by `python -m replay.trace_replay --out OUT`. `python -m replay.tabellen OUT` prints the tables |
+| Tables 7.9, 7.10, 7.12, A.4 to A.7, A.9, A.10 and Figures 7.4 and 7.5 | Forecast archive: `evidence/prognose-archiv-20261127/` and `analysen/`. `analysen/README.md` gives the command for each result |
 
 ## Tests
 
@@ -98,11 +100,11 @@ The run archives in this repository differ from the archives written on the GPU 
 - The forecast values are removed from `training/*/carbon-state.json`, from the `carbon_decision` events in `training/*/events.jsonl` and from `training/schnelltest/forecast.json`. The decisions, their reasons, the emission estimates and the provenance of each forecast (file name and SHA-256) are kept.
 - `prognose-archiv-20261127/realisiert.csv` keeps only the proxy column.
 
-The evaluation scripts in `uebung/messung/` give the same output for the original and the changed archives. The original archives are kept by the author and are available to examiners on request.
+The evaluation scripts in `uebung/messung/` give the same output for the original and the changed archives.
 
 ## Data that is not in this repository
 
-- The raw forecast archive (hourly responses of Electricity Maps, Energy-Charts, ENTSO-E and Corrently) and all Electricity Maps values. Examiners can get the archive bundle on request.
+- The raw forecast archive (hourly responses of Electricity Maps, Energy-Charts, ENTSO-E and Corrently) and all Electricity Maps values.
 - Model weights and datasets. `workload/gpt2_daten.py` downloads GPT-2 (Modified MIT License, OpenAI) and WikiText-103 (CC BY-SA). ResNet-18 trains from scratch on CIFAR-10.
 
 ## License

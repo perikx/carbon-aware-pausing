@@ -1,6 +1,6 @@
 # Analyses of the longer forecast archive
 
-These scripts produce the results that the thesis added on 5 December 2026. They import the modules of this repository unchanged. Run them from the repository root.
+These scripts produce the thesis results that use the forecast archive up to 5 December 2026. They import the modules of this repository unchanged. Run them from the repository root.
 
 ## Inputs
 
@@ -11,14 +11,14 @@ These scripts produce the results that the thesis added on 5 December 2026. They
 | `OLD_GENERATION` | `evidence/prognose-archiv-20261127/energy-charts/` |
 | `NEW_GENERATION` | `analysen/data/energy-charts/`: Energy-Charts net generation up to 5 December 2026, 07:00 UTC. The first five files are identical to those in `OLD_GENERATION`. `public_power_2026-11-25.json` was downloaded again, because the old file ends on 27 November, and `public_power_2026-12-02.json` is new. `abruf.txt` records URL, time and SHA-256 of these two downloads |
 
-The two archive bundles contain raw Electricity Maps forecasts and are not public. Examiners can get them on request.
+The archive bundles are not part of this repository.
 
 ## Commands
 
 | Thesis item | Command | Output |
 |---|---|---|
-| Tables 7.8 and 7.9 | `python analysen/archiv_lang.py . OLD_ARCHIVE NEW_ARCHIVE OLD_GENERATION NEW_GENERATION OUT` | `start-pause-zerlegung.csv`, `archiv-lang.csv`, `archiv-lang.meta.json` |
-| Thinned sample over all start hours (Table 7.9) | `python analysen/ausduennung.py . OLD_ARCHIVE NEW_ARCHIVE OLD_GENERATION NEW_GENERATION OUT` | `ausduennung.csv` |
+| Tables 7.9 and 7.10 | `python analysen/archiv_lang.py . OLD_ARCHIVE NEW_ARCHIVE OLD_GENERATION NEW_GENERATION OUT` | `start-pause-zerlegung.csv`, `archiv-lang.csv`, `archiv-lang.meta.json` |
+| Thinned sample over all start hours (Table 7.10) | `python analysen/ausduennung.py . OLD_ARCHIVE NEW_ARCHIVE OLD_GENERATION NEW_GENERATION OUT` | `ausduennung.csv` |
 | Dry run up to 5 December | `python -m prognose_archiv.nachspielen trockenlauf --ziel NEW_ARCHIVE --erzeugung NEW_GENERATION --aus OUT` | `trockenlauf.csv`, `trockenlauf-zusammenfassung.csv` |
 | Share of release positions in which none of the four comparison runs pauses | `python analysen/nullpause.py OUT/trockenlauf.csv` | printed: 265 of 632 (41.9 %) up to 27 November, 382 of 816 (46.8 %) up to 5 December |
 | Sensitivity to the transition parameter 2.52 kJ | `python analysen/sens_252.py . OLD_ARCHIVE OLD_GENERATION evidence/prognose-archiv-20261127/laeufe-nachgespielt.json OUT/sens-252.json` | `sens-252.json` |
